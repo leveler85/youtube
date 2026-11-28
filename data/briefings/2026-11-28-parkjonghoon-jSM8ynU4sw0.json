@@ -1,0 +1,19 @@
+{
+  "video_id": "jSM8ynU4sw0",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "연준의 도박, 금리 올려 금리 잡겠다고? (박종훈의 지식한방)",
+  "published_at": "2026-11-28T08:00:03Z",
+  "video_url": "https://www.youtube.com/watch?v=jSM8ynU4sw0",
+  "thumbnail_url": "https://i.ytimg.com/vi/jSM8ynU4sw0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-11-28T16:42:40.250294Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

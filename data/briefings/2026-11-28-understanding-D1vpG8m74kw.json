@@ -1,0 +1,19 @@
+{
+  "video_id": "D1vpG8m74kw",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "비싸진 유럽 자동차, 가격 올린 범인은 누구인가",
+  "published_at": "2026-11-28T14:15:17Z",
+  "video_url": "https://www.youtube.com/watch?v=D1vpG8m74kw",
+  "thumbnail_url": "https://i.ytimg.com/vi/D1vpG8m74kw/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-11-28T16:42:43.620175Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

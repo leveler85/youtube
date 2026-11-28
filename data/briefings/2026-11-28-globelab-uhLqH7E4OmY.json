@@ -1,0 +1,19 @@
+{
+  "video_id": "uhLqH7E4OmY",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "\"싹 다 쓸어버려\" 까불다가 임자 만난 아이티 갱단 근황 [지구본 뉴스룸]",
+  "published_at": "2026-11-27T23:00:14Z",
+  "video_url": "https://www.youtube.com/watch?v=uhLqH7E4OmY",
+  "thumbnail_url": "https://i.ytimg.com/vi/uhLqH7E4OmY/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-11-28T16:42:47.158973Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
