@@ -1,0 +1,19 @@
+{
+  "video_id": "qfSxosVa3Fo",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "레오폴드 주주서한 공개… SK하이닉스와 SOXL 지금부터 더 상승한다고?",
+  "published_at": "2026-11-29T07:52:52Z",
+  "video_url": "https://www.youtube.com/watch?v=qfSxosVa3Fo",
+  "thumbnail_url": "https://i.ytimg.com/vi/qfSxosVa3Fo/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-11-29T16:49:03.603860Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

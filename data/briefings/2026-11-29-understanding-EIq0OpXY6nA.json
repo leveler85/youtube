@@ -1,0 +1,19 @@
+{
+  "video_id": "EIq0OpXY6nA",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[남궁민의 북언더 몰아보기] 3조 쓸어 담다 아내가 증발했다, 살아남은 사업가의 폭로   | 북언더스탠딩 | 레드룰렛 | 북칼럼니스트 남궁민 작가",
+  "published_at": "2026-11-29T11:55:18Z",
+  "video_url": "https://www.youtube.com/watch?v=EIq0OpXY6nA",
+  "thumbnail_url": "https://i.ytimg.com/vi/EIq0OpXY6nA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-11-29T16:48:55.036650Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

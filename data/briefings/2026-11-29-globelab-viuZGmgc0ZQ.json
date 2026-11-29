@@ -1,0 +1,19 @@
+{
+  "video_id": "viuZGmgc0ZQ",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "중국으로 새는 한국 기술, 유출은 어디서 시작되나? f. 법무법인 율촌 [지구본 초대석]",
+  "published_at": "2026-11-28T23:00:21Z",
+  "video_url": "https://www.youtube.com/watch?v=viuZGmgc0ZQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/viuZGmgc0ZQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-11-29T16:48:57.926020Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
