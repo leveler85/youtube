@@ -1,0 +1,19 @@
+{
+  "video_id": "cJ2K_7jBk58",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "지리차에 인수된 뒤 2조 벌던 볼보가 7,300억 적자로 추락한 이유. 다이슨 출신 CEO 영입하며 전기차 올인했다가 생산까지 막혀 (언더스탠딩 박세훈 팀장)",
+  "published_at": "2026-11-30T07:55:20Z",
+  "video_url": "https://www.youtube.com/watch?v=cJ2K_7jBk58",
+  "thumbnail_url": "https://i.ytimg.com/vi/cJ2K_7jBk58/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-11-30T20:57:54.703296Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

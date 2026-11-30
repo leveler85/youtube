@@ -1,0 +1,19 @@
+{
+  "video_id": "J-Nfu4V-IO4",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[이승훈의 비만약 2부] 연구 노트 넘겨줬더니 비만약 특허까지 가로챘다. 하버드 교수는 왜 이름 지웠나",
+  "published_at": "2026-11-30T12:25:24Z",
+  "video_url": "https://www.youtube.com/watch?v=J-Nfu4V-IO4",
+  "thumbnail_url": "https://i.ytimg.com/vi/J-Nfu4V-IO4/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-11-30T20:57:54.046032Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
