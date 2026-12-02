@@ -1,0 +1,19 @@
+{
+  "video_id": "Ad2fsS1k77Q",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "미국 소련 모두 이란에 등 돌린 이란-이라크 전쟁, 20대 운동권이 이 중공업 키우며 버텼다 (임명묵 작가)",
+  "published_at": "2026-12-01T07:55:33Z",
+  "video_url": "https://www.youtube.com/watch?v=Ad2fsS1k77Q",
+  "thumbnail_url": "https://i.ytimg.com/vi/Ad2fsS1k77Q/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-02T05:32:49.499820Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

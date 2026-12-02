@@ -1,0 +1,19 @@
+{
+  "video_id": "224500694625",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "앤트로픽 주가가 바닥을 찍고 올라오는 이유는?",
+  "published_at": "2026-12-01T22:20:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224500694625",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMTgg/MDAxNzk2MTYxMjI1NTMx.LbSU0e2NZQNSq7U9cXVTWH6Z9ZAdObAhTVkcqr0hHIcg.oNCWrGG7tYS1w8dHZGxjPAfdECmf9HozdIzKs6cCFXcg.PNG/q2h9qrxq.png?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**앤트로픽 주가 반등의 비밀**\n\n공모가 아래로 추락했던 앤트로픽 주가가 바닥을 찍고 반등한 배경에는 기업 가치 재평가보다 글로벌 주가지수 편입에 따른 기계적 수급 요인이 자리 잡고 있다. 주요 지수 추종 자산이 벤치마크 편입 종목을 의무적으로 매수해야 하는 구조적 특성과 헤지펀드의 차익거래가 맞물리면서 주가를 끌어올리고 있다.\n\n모건 스탠리 캐피털 인터내셔널 글로벌 스탠더드 지수 편입을 시작으로 연말까지 대규모 패시브 매수세가 집중될 예정이다. 12월 11일 러셀 미국 지수, 12월 18일 파이낸셜 타임스 스톡 익스체인지 글로벌 지수와 나스닥100 지수 편입이 줄줄이 대기 중이다. 제이피모건은 나스닥100 편입에 따른 매수 수요만 127억 달러에 이를 것으로 추산하며, 분석기관들은 총 지수 추종 자금의 매수 수요가 190억 달러를 상회할 것으로 본다. 반면 12월 15일에는 기업공개 당시 공모 주식의 27%에 달하는 3억 300만 주, 금액으로는 333억 달러 규모의 락업 물량이 해제되면서 거대한 매도 압력도 동시에 대기하고 있다. \n\n지수 편입 효과로 유입되는 190억 달러의 매수세와 333억 달러를 상회하는 락업 해제 물량 간의 충돌은 연말연시 앤트로픽 주가의 방향성을 결정할 핵심 변수다. 12월 중순의 지수 편입 일정과 락업 해제, 그리고 2027년 1월로 이어지는 추가 락업 해제 스케줄 속에서 매수와 매도 세력 간의 공방전이 시장의 주요 관전 포인트가 될 것이다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-02T05:33:05.946049Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

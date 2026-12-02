@@ -1,0 +1,19 @@
+{
+  "video_id": "224500740013",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "워렌 버핏 선생님의 명복을 빕니다.",
+  "published_at": "2026-12-01T23:20:38Z",
+  "video_url": "https://blog.naver.com/ranto28/224500740013",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMjEy/MDAxNzk2MTY3MDQ1MjA1.4DYnF34YXviDvkRHa9GVs-rc-fost_PTMDCq5AbUYYcg.C8Y-gLa41XiWQB-H77jyJhqr6NegHljsToIUetk51e8g.PNG/image.png?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**워런 버핏의 별세와 버크셔 해서웨이의 전환점**\n\n버크셔 해서웨이는 워런 버핏 명예회장이 2026년 12월 1일 미국 네브래스카주 오마하에서 96세를 일기로 평온하게 세상을 떠났다고 공식 발표했다. 버핏의 별세로 투자의 거장이자 전 세계 수백만 명에게 영감을 주었던 한 시대가 저물었으며, 버크셔 해서웨이는 그레그 에이블 최고경영자와 하워드 버핏 이사회 의장을 중심으로 안정적인 경영 체제를 유지하고 있다. 고인의 사망 원인은 공식 발표되지 않았으나, 지난 6월 발생한 낙상에 따른 다리 골절과 이로 인한 신체 활동 저하가 주요 원인으로 지목된다.\n\n버크셔 해서웨이가 공개한 공식 부고에 따르면, 워런 버핏은 1930년 8월 30일생으로 향년 96세였으며 오랜 투병 생활 없이 생의 마지막까지 경영진과 교류했다. 현 CEO인 그레그 에이블의 추모문에 따르면 버핏은 사망 직전인 지난주까지도 함께 아이스크림을 먹으며 사업 이야기를 나눌 정도로 정신적 예리함을 유지했다. 하워드 버핏 이사회 의장은 아버지가 가족과 친구들 다음으로 버크셔 해서웨이를 사랑했으며, 2026년 9월 회장직에서 물러날 당시 회사가 훌륭한 경영진의 손에 맡겨져 있다고 언급한 사실을 전했다. 버크셔 해서웨이와 유가족은 다가오는 연례 주주총회에서 고인의 삶을 기리는 공식 행사를 개최할 예정이며, 전 세계 추모 메시지는 rememberingwarren@brka.com을 통해 접수받고 있다.\n\n이번 부고는 단순한 개인의 타계를 넘어 글로벌 자본시장의 상징적인 정신적 지주가 완전히 퇴장했음을 알리는 역사적 사건이다. 뉴욕증권거래소에 상장된 버크셔 해서웨이의 주식 티커 BRK.A와 BRK.B를 둘러싼 향후 시장의 반응과, 창업주 부재 속에서 그레그 에이블 체제가 가치투자 철학을 어떻게 이어갈지가 다음 관전 포인트다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-02T05:33:03.340624Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
