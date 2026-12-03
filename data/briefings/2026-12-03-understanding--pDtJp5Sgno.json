@@ -1,0 +1,19 @@
+{
+  "video_id": "-pDtJp5Sgno",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "12/3(목) 에너지 시장의 반전 내년엔 이게 더 귀해진다 (권효재 대표 / COR에너지인사이트)",
+  "published_at": "2026-12-03T08:39:01Z",
+  "video_url": "https://www.youtube.com/watch?v=-pDtJp5Sgno",
+  "thumbnail_url": "https://i.ytimg.com/vi/-pDtJp5Sgno/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-03T09:58:01.061123Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

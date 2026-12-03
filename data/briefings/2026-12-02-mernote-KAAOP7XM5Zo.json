@@ -1,0 +1,19 @@
+{
+  "video_id": "KAAOP7XM5Zo",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "삼성 휴머노이드, 춤 대신 나사를 돌린다? 1월 CES에서 드러날 손의 정체",
+  "published_at": "2026-12-02T09:01:08Z",
+  "video_url": "https://www.youtube.com/watch?v=KAAOP7XM5Zo",
+  "thumbnail_url": "https://i.ytimg.com/vi/KAAOP7XM5Zo/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-03T09:58:07.296532Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

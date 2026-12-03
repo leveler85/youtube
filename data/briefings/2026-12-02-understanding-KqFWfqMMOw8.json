@@ -1,0 +1,19 @@
+{
+  "video_id": "KqFWfqMMOw8",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "전투기 수직이착륙이 가능하다면?",
+  "published_at": "2026-12-02T14:15:23Z",
+  "video_url": "https://www.youtube.com/watch?v=KqFWfqMMOw8",
+  "thumbnail_url": "https://i.ytimg.com/vi/KqFWfqMMOw8/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-03T09:58:02.064285Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

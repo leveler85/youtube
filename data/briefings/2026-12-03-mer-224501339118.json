@@ -1,0 +1,19 @@
+{
+  "video_id": "224501339118",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "아파트 관리비는 얼마까지 올라갈까? (feat 아파트 이야기 6)",
+  "published_at": "2026-12-02T15:10:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224501339118",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMTgy/MDAxNzk2MTkyOTc0NTcx.gzYqVLMuGJsVRl07K1xAODfWhe60FVGmf9p43NT7KwQg.J53oJYqqj-LFDJtQfI2IOpp_a2oMeSGxh4NhF5NNKbEg.JPEG/l2v8xgtp.JPG?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**아파트 노후화와 장기수선충당금 폭탄 리스크**\n\n아파트의 뼈대인 철근콘크리트는 적절한 관리를 거치면 100년 이상 사용할 수 있지만, 수도배관이나 승강기 등 소모품 역할을 하는 주요 시설의 수명은 그보다 훨씬 짧다. 한국 아파트의 대다수는 내부 구조를 바꾸기 어려운 벽식 구조로 지어졌으며, 배관 등이 벽과 바닥에 묻혀 있어 노후화될수록 수리 과정과 비용이 크게 증가한다. 현재 아파트 수리를 위해 미리 적립하는 장기수선충당금이 턱없이 부족하게 운영되고 있어, 향후 심각한 재정적 부담으로 작용할 가능성이 높다.\n\n한국주택토지공사(LH)의 가이드라인에 따르면 전용면적 1제곱미터당 695.3원을 적립해야 하지만, 2025년 3월 아파트아이 자료에 따르면 실제 평균 적립액은 279원에 불과하다. 국민평형인 전용 84제곱미터 기준으로 매달 5만 8천 원을 모아야 하지만 실제로는 2만 3천 원 정도만 적립되고 있어, 30년이 경과하면 세대당 1,260만 원의 적립금이 부족해진다. 단기 거주자들의 반발과 재건축 기대감 때문에 적립금을 낮게 유지해 온 결과다. 반면 먼저 아파트 노후화를 겪은 일본의 경우, 전용 84제곱미터 기준 월평균 17만 3천 원을 적립하고 있으며 일본 정부는 이를 27만 원까지 올릴 것을 권고하고 있다.\n\n2026년 기준으로 전국 아파트 1,310만 가구 중 준공 30년을 초과한 아파트가 337만 가구에 달하는 만큼, 재건축이 지연될 경우 턱없이 부족했던 장기수선충당금은 감당하기 힘든 관리비 폭탄으로 돌아오게 된다. 따라서 노후 아파트의 물리적 수명과 실제 수리 비용 간의 괴리를 직시하고, 적립금 현실화 방안을 마련하는 것이 시급하다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-03T09:58:19.031263Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
