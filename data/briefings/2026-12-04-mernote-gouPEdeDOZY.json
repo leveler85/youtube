@@ -1,0 +1,19 @@
+{
+  "video_id": "gouPEdeDOZY",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "73달러에서 110달러까지, 앤트로픽을 묻지도 따지지도 않고 사들이는 돈",
+  "published_at": "2026-12-04T08:34:09Z",
+  "video_url": "https://www.youtube.com/watch?v=gouPEdeDOZY",
+  "thumbnail_url": "https://i.ytimg.com/vi/gouPEdeDOZY/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-04T16:43:23.074294Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

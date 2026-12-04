@@ -1,0 +1,19 @@
+{
+  "video_id": "6VvMoTf9Evc",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "분양시장은 뜨거운데, 내 집 마련은 언제쯤 될까",
+  "published_at": "2026-12-03T10:01:26Z",
+  "video_url": "https://www.youtube.com/watch?v=6VvMoTf9Evc",
+  "thumbnail_url": "https://i.ytimg.com/vi/6VvMoTf9Evc/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-04T16:43:12.872042Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

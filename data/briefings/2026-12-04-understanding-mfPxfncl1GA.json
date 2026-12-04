@@ -1,0 +1,19 @@
+{
+  "video_id": "mfPxfncl1GA",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "미국 2.5배 에너지 붓는 중국, AI 시대에 한국 제조업이 밀리는 이유 [전기국가 1부] (단국대 경제학과 조홍종 교수)",
+  "published_at": "2026-12-04T08:01:49Z",
+  "video_url": "https://www.youtube.com/watch?v=mfPxfncl1GA",
+  "thumbnail_url": "https://i.ytimg.com/vi/mfPxfncl1GA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-04T16:43:19.272623Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

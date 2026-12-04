@@ -1,0 +1,19 @@
+{
+  "video_id": "224504083345",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "일본 엔화가 요즘 왜 이럴까?",
+  "published_at": "2026-12-04T15:10:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224504083345",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMjE2/MDAxNzk2MzgxNjAwNDcx.7mLRbb1XgmgjElNd4tPH54wz8JS44tBvRfbUgPZZ2eAg.b1upPufp3eKY1XU_G5ZEOj5dxfW7J7SPuehjngPB3tkg.JPEG/h980cqrm.jpg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**일본 엔화 약세와 확장 재정의 본질**\n\n일본의 최근 엔화 약세와 재정 정책은 단순한 경기 부양을 넘어 인플레이션을 활용해 국가부채를 축소하려는 고도의 경제 전략에서 비롯된다. 과거 플라자합의와 버블 경제 붕괴로 잃어버린 30년을 겪은 일본은, 소비세 인상으로 다진 재정 여력을 바탕으로 대규모 확장 재정을 펼치며 정면 돌파를 시도하고 있다.\n\n다카이치 내각은 21조 3000억 엔 규모의 역대 최대 종합경제대책을 단행하며 18세 이하 자녀 1인당 2만 엔 지급, 전기·가스요금 보조, 휘발유 유류세 리터당 25.1엔 폐지 등을 결정했다. 이 중 17조 7000억 엔은 추가경정예산 편성을 통한 적자재정으로 조달되며, 이는 국채 발행 증가와 국채 금리 상승으로 이어져 엔화 가치를 낮추는 요인으로 작용한다. 여기에 2년간 식품 소비세를 1%로 인하하고 차액을 현금으로 환급하는 정책까지 더해져 연간 5조 엔의 세수가 추가로 감소할 예정이다. 국제통화기금(IMF)은 이 같은 인플레이션이 명목 국내총생산(GDP)을 키워 일본의 총부채비율을 낮출 것으로 예상하며, 실제로 2026년 10월 일본의 수입물가는 1년 전보다 24.8% 폭등한 상태다.\n\n감세와 보조금이라는 달달한 정책은 단기적으로 지지율을 올리고 경기를 부양하지만, 장기적으로는 다음 세대의 부채 부담을 눈덩이처럼 키우는 부작용을 내포한다. 인플레이션으로 빚을 녹이는 이 전략이 언제까지 지속될 수 있을지가 향후 글로벌 환율 시장과 일본 경제를 읽는 핵심 관전 포인트다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-04T16:43:36.768269Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

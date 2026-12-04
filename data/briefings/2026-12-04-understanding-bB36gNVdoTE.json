@@ -1,0 +1,19 @@
+{
+  "video_id": "bB36gNVdoTE",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "'통통마쿠트' 갱단이 지배하는 나라 아이티. 왜 이렇게 됐을까",
+  "published_at": "2026-12-04T14:15:38Z",
+  "video_url": "https://www.youtube.com/watch?v=bB36gNVdoTE",
+  "thumbnail_url": "https://i.ytimg.com/vi/bB36gNVdoTE/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-04T16:43:18.685721Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

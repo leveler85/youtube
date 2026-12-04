@@ -1,0 +1,19 @@
+{
+  "video_id": "AHBvh11v4-o",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "기업이 돈을 번다고 내 주식이 오를 것이라는 순진한 생각",
+  "published_at": "2026-12-04T11:16:39Z",
+  "video_url": "https://www.youtube.com/watch?v=AHBvh11v4-o",
+  "thumbnail_url": "https://i.ytimg.com/vi/AHBvh11v4-o/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-04T16:43:12.035962Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

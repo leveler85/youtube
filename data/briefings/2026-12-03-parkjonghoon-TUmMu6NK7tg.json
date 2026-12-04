@@ -1,0 +1,19 @@
+{
+  "video_id": "TUmMu6NK7tg",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "데드캣 바운스였나? 주가 급락의 진짜 이유 (박종훈의 지식한방)",
+  "published_at": "2026-12-03T10:15:21Z",
+  "video_url": "https://www.youtube.com/watch?v=TUmMu6NK7tg",
+  "thumbnail_url": "https://i.ytimg.com/vi/TUmMu6NK7tg/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-04T16:43:09.130468Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

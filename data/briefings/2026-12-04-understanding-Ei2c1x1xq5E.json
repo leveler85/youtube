@@ -1,0 +1,19 @@
+{
+  "video_id": "Ei2c1x1xq5E",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[하이라이트] 생각만으로 화면 조작하고 시력 회복까지. 뉴럴링크의 진짜 한계는 (한양대 바이오메디컬공학과 임창환 교수)",
+  "published_at": "2026-12-04T12:25:34Z",
+  "video_url": "https://www.youtube.com/watch?v=Ei2c1x1xq5E",
+  "thumbnail_url": "https://i.ytimg.com/vi/Ei2c1x1xq5E/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-04T16:43:18.994876Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

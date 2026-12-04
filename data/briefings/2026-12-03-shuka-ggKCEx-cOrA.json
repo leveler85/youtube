@@ -1,0 +1,19 @@
+{
+  "video_id": "ggKCEx-cOrA",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
+  "published_at": "2026-12-03T12:14:44Z",
+  "video_url": "https://www.youtube.com/watch?v=ggKCEx-cOrA",
+  "thumbnail_url": "https://i.ytimg.com/vi/ggKCEx-cOrA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-04T16:43:12.345979Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
