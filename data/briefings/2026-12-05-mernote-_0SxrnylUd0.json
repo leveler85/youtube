@@ -1,0 +1,19 @@
+{
+  "video_id": "_0SxrnylUd0",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "은행도 카카오톡도 같은 암호를 쓰는데… 왜 비트코인만 14% 폭락했을까?",
+  "published_at": "2026-12-05T05:45:45Z",
+  "video_url": "https://www.youtube.com/watch?v=_0SxrnylUd0",
+  "thumbnail_url": "https://i.ytimg.com/vi/_0SxrnylUd0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-05T16:54:33.002498Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

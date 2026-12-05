@@ -1,0 +1,19 @@
+{
+  "video_id": "XA58VNO6ruo",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "2차전지보다 커진 K뷰티 수출, 아모레·LG생건 천하는 왜 무너졌나 (피치덱 이동열 대표)",
+  "published_at": "2026-12-05T11:55:33Z",
+  "video_url": "https://www.youtube.com/watch?v=XA58VNO6ruo",
+  "thumbnail_url": "https://i.ytimg.com/vi/XA58VNO6ruo/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-05T16:54:27.576164Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

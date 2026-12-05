@@ -1,0 +1,19 @@
+{
+  "video_id": "OloFyGHylHg",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[하이라이트] 시리아·헤즈볼라 붕괴. 예멘서 배상금 요구받은 빈 살만의 위기 (임명묵 작가)",
+  "published_at": "2026-12-05T05:55:14Z",
+  "video_url": "https://www.youtube.com/watch?v=OloFyGHylHg",
+  "thumbnail_url": "https://i.ytimg.com/vi/OloFyGHylHg/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-05T16:54:27.964859Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

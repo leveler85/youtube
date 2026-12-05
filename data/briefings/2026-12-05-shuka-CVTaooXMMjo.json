@@ -1,0 +1,19 @@
+{
+  "video_id": "CVTaooXMMjo",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "모히또 한잔, 젓지 말고 흔들어서.",
+  "published_at": "2026-12-05T10:33:10Z",
+  "video_url": "https://www.youtube.com/watch?v=CVTaooXMMjo",
+  "thumbnail_url": "https://i.ytimg.com/vi/CVTaooXMMjo/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-05T16:54:20.423673Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

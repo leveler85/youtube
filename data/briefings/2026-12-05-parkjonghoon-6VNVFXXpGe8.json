@@ -1,0 +1,19 @@
+{
+  "video_id": "6VNVFXXpGe8",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "반토막 난 주식, 지금 사면 부자될까? (박종훈의 지식한방)",
+  "published_at": "2026-12-05T10:05:27Z",
+  "video_url": "https://www.youtube.com/watch?v=6VNVFXXpGe8",
+  "thumbnail_url": "https://i.ytimg.com/vi/6VNVFXXpGe8/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-05T16:54:16.849055Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

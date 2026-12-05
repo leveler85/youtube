@@ -1,0 +1,19 @@
+{
+  "video_id": "zFt1RrtuShI",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "청약통장 해지 안하는 법",
+  "published_at": "2026-12-05T12:17:50Z",
+  "video_url": "https://www.youtube.com/watch?v=zFt1RrtuShI",
+  "thumbnail_url": "https://i.ytimg.com/vi/zFt1RrtuShI/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-05T16:54:20.053552Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
