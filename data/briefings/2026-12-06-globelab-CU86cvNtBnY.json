@@ -1,0 +1,19 @@
+{
+  "video_id": "CU86cvNtBnY",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "서울대 박사도 별수 없다? 공부의 종말 댓글 읽기 [지구본 회의실]",
+  "published_at": "2026-12-05T23:00:27Z",
+  "video_url": "https://www.youtube.com/watch?v=CU86cvNtBnY",
+  "thumbnail_url": "https://i.ytimg.com/vi/CU86cvNtBnY/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-06T16:53:59.964609Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "224506161916",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "앤트로픽과 오픈AI가 공동성명을 낸 이유. 내 은행앱은 괜찮을까?",
+  "published_at": "2026-12-06T15:10:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224506161916",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMDZfOSAg/MDAxNzk2NTQzODcyNTQ5.hV8Es9qntMtMmtHZbClerECjpCkbxossjBquDUjGiRog.03gTj-rfO7CL7a9lRmQQaE0MTOlb6softfemmX_chxsg.JPEG/clythipn.jpg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**인공지능이 찾아낸 현대 암호체계의 치명적 결함**\n\n앤트로픽과 오픈AI가 공동성명을 통해 인공지능이 기존 공개키 암호 체계의 수학적 약점을 독자적으로 발견했다고 공식 확인했다. 양자컴퓨터 없이도 인공지능이 자물쇠 설계도의 자체 결함을 찾아냈다는 점에서 보안 업계에 큰 충격을 주고 있다. 미국 국가안보국과 영국 국가사이버보안센터가 이를 재확인했으며, 빅테크와 각국 정부는 긴급 대응에 돌입했다.\n\n두 AI 기업은 자체 양자내성암호 전환 시점을 2027년 상반기로 앞당기고 핵심 시스템은 그보다 먼저 마무리하겠다고 밝혔다. 미국 국가안보국이 발표한 점검 목록과 업계 해석에 따르면 가장 널리 쓰이는 자물쇠 모델인 피-256과 커브25519 계열이 점검 대상이다. 구글 크롬은 2027년 3월 15일부터 피-256 키를 쓰는 인증기관을 신뢰하지 않겠다고 발표했다. 암호화폐 시장에서도 변화가 감지되어 바이낸스는 콜드월렛 자산을 공개키가 드러나지 않은 새 주소로 분산 이전하고 있으며, 2009년에서 2010년에 채굴된 뒤 잠들어 있던 9,450비트코인도 16년 만에 최신 지갑으로 이동했다.\n\n이번 사태는 보안 업계 전반에 걸쳐 기존 암호체계의 조기 퇴출과 양자내성암호로의 전환을 강제하는 결정적 계기가 되었다. 일반 사용자는 개별 인증서 재발급을 요구하는 사칭 문자 등에 주의하고 은행앱 등의 자동 업데이트를 유지해야 하며, 다음 관전 포인트는 사토시 추정 물량 110만 비트코인의 실제 이동 여부다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-06T16:54:04.512853Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

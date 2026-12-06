@@ -1,0 +1,19 @@
+{
+  "video_id": "224505759730",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "12월에 가성비 극강이 되는 것은? (feat 주말에 뭐먹지)",
+  "published_at": "2026-12-06T00:26:20Z",
+  "video_url": "https://blog.naver.com/ranto28/224505759730",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMDZfMTY1/MDAxNzk2NTE1ODgxNjU5.Dw4mbxiu0DdAaTdMU1syzvgYQNGjAIvaqIXp0A30DjYg.eftC5gINQxVXWMkfV2zDXpWKPDHmpnkCKfVIWNbA-sIg.JPEG/zhugmtjz.jpg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**겨울철 가성비 최고의 횟감, 밀치**\n\n12월이 되면 부산과 경남 지역 횟집에서 흔히 볼 수 있는 밀치는 겨울철에 가성비가 극대화되는 횟감이다. 표준명은 가숭어인 밀치는 숭어와 달리 양식이 가능하며, 12월부터 겨울철 동안 특유의 흙냄새 걱정 없이 기름진 맛을 즐길 수 있다. 이 시기에는 축제식이나 해상가두리식 등 어떤 방식으로 양식된 밀치든 수온 하락으로 인해 품질의 차이가 줄어든다.\n\n숭어와 가숭어의 가장 큰 약점은 펄 바닥의 미생물에서 비롯되는 지오스민과 2-MIB 성분으로 인한 흙냄새다. 숭어는 연안을 넓게 돌아다녀 양식이 불가능하고 자연산만 존재하지만, 밀치는 민물과 바닷물이 섞이는 지역에 머물러 양식이 가능하다. 하동, 통영, 거제 등은 해상가두리식으로 밀치를 출하하며, 서해안 일부 지역은 갯벌에 둑을 쌓아 바닷물을 끌어들이는 축제식으로 키운다. 축제식 밀치는 자연 먹이를 먹어 사료비가 적게 드는 장점이 있으나 흙냄새가 날 가능성이 상대적으로 높다. 그러나 겨울철에는 차가운 수온 덕분에 미생물이 줄어들고 생선 몸속의 냄새 성분이 빠져나가 양식 방식과 관계없이 맛있는 상태가 된다.\n\n겨울 밀치는 지방이 듬뿍 올라와 있어 묽은 일반 간장보다는 진하고 감칠맛이 강한 회 전용 간장과 궁합이 좋다. 효고현 아다치양조에서 생간장에 누룩을 더해 두 번 숙성시켜 만드는 무라사키노 시즈쿠 간장은 진한 농도와 향으로 기름진 살에 잘 어울린다. 경제 일반의 통념과 달리 12월부터 2월까지의 밀치는 가격과 맛을 모두 충족하는 드문 가성비 식재료다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-06T16:54:07.213747Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

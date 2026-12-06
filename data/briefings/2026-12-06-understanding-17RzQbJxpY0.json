@@ -1,0 +1,19 @@
+{
+  "video_id": "17RzQbJxpY0",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "고령고용 1명 늘면 청년신입 최대 1.5명 이상 줄어든다. 정년 연장 여당 입법 초읽기. 2028년부터 재고용 의무화 노사 모두 반대(언더스탠딩 백종훈 기자)",
+  "published_at": "2026-12-06T11:55:18Z",
+  "video_url": "https://www.youtube.com/watch?v=17RzQbJxpY0",
+  "thumbnail_url": "https://i.ytimg.com/vi/17RzQbJxpY0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-06T16:53:56.784399Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

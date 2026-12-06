@@ -1,0 +1,19 @@
+{
+  "video_id": "JDZDZV8uglQ",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "AI-전기화 서두를수록 커지는 전력 및 자원 무기화. 재생에너지 공급망에서 중국 의존 더 커져.(한양대 자원환경공학과 김진수 교수)",
+  "published_at": "2026-12-06T05:55:31Z",
+  "video_url": "https://www.youtube.com/watch?v=JDZDZV8uglQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/JDZDZV8uglQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-06T16:53:57.102296Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
