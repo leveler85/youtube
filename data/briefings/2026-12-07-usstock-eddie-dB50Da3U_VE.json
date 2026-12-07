@@ -1,0 +1,19 @@
+{
+  "video_id": "dB50Da3U_VE",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "모두가 FOMC만 보고 있습니다. 정작 더 무서운 것은 따로 있습니다",
+  "published_at": "2026-12-07T07:40:36Z",
+  "video_url": "https://www.youtube.com/watch?v=dB50Da3U_VE",
+  "thumbnail_url": "https://i.ytimg.com/vi/dB50Da3U_VE/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-07T21:32:49.964428Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

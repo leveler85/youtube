@@ -1,0 +1,19 @@
+{
+  "video_id": "mAcnWBJgFUI",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "서울 트램(노면전차) 개통 3번째 연기 왜...도로냐 철도냐, 신호기 교통안전시설 심의 등 위례신도시 트램 논란 (백종훈 기자)",
+  "published_at": "2026-12-07T12:25:07Z",
+  "video_url": "https://www.youtube.com/watch?v=mAcnWBJgFUI",
+  "thumbnail_url": "https://i.ytimg.com/vi/mAcnWBJgFUI/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-07T21:32:45.242447Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

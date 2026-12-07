@@ -1,0 +1,19 @@
+{
+  "video_id": "AQf4GzIHuYE",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "네이버 카카오에 없는 AI비서, 6명이 만들었다",
+  "published_at": "2026-12-07T14:15:33Z",
+  "video_url": "https://www.youtube.com/watch?v=AQf4GzIHuYE",
+  "thumbnail_url": "https://i.ytimg.com/vi/AQf4GzIHuYE/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-07T21:32:44.935761Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

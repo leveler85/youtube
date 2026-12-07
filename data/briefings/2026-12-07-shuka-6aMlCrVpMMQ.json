@@ -1,0 +1,19 @@
+{
+  "video_id": "6aMlCrVpMMQ",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "$☆♤ 합법 미국 놀이터 23시간 개장 ♤☆$",
+  "published_at": "2026-12-07T03:38:19Z",
+  "video_url": "https://www.youtube.com/watch?v=6aMlCrVpMMQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/6aMlCrVpMMQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-07T21:32:40.563695Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
