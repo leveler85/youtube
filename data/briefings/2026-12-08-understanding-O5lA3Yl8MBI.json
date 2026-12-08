@@ -1,0 +1,19 @@
+{
+  "video_id": "O5lA3Yl8MBI",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "국제 유가 내렸는데 정제마진은 고공행진. 러시아·중동의 정유공장 피격과 중국 수출 금지에 디젤 대란 [1부] (COR산업전략연구원 권효재 대표(서울대 겸임 교수))",
+  "published_at": "2026-12-08T07:55:05Z",
+  "video_url": "https://www.youtube.com/watch?v=O5lA3Yl8MBI",
+  "thumbnail_url": "https://i.ytimg.com/vi/O5lA3Yl8MBI/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-08T20:07:18.176532Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

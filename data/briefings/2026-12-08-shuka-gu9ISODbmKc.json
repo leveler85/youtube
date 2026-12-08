@@ -1,0 +1,19 @@
+{
+  "video_id": "gu9ISODbmKc",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인가",
+  "published_at": "2026-12-08T11:13:54Z",
+  "video_url": "https://www.youtube.com/watch?v=gu9ISODbmKc",
+  "thumbnail_url": "https://i.ytimg.com/vi/gu9ISODbmKc/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-08T20:07:13.476453Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

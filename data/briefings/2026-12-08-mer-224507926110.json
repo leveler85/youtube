@@ -1,0 +1,19 @@
+{
+  "video_id": "224507926110",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "테슬라와 스페이스X의 합병에 어떤 문제가?",
+  "published_at": "2026-12-07T22:20:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224507926110",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMDhfMjk4/MDAxNzk2NjU3MTExODA1.PCLkSlnAAIcIUzb9KBKmgP5FUBFtXV2nufALd5tk09sg.kJCigJNrfSBI_aQlf072Xt8jslQOfWQMLDmRuqXwrHMg.PNG/image.png?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**테슬라와 스페이스X 합병 무산의 배경**\n\n일론 머스크가 이끄는 테슬라와 스페이스X의 합병 협상이 기업가치 산정과 국가안보 문제라는 거대한 장벽을 넘지 못하고 공식 종료되었다. 양사는 2026년 12월 7일 합병 협상 종료를 공시했으며, 일론 머스크의 의지나 단순한 경영권 행사를 넘어 주주 보호와 미중 갈등이라는 복잡한 이해관계가 충돌한 결과다.\n\n과거 26억 달러 규모의 솔라시티 인수 당시 7년 가까운 소송전을 치렀던 머스크는, 이번 3조 달러가 넘는 초대형 합병에서 이해당사자로서 협상에서 배제되었다. 양사 특별위원회가 협상을 진행하는 과정에서 테슬라 주가는 14% 상승한 반면 스페이스X 주가는 6% 하락하여 주식교환 비율이 테슬라 1주당 스페이스X 2.53주에서 3.06주로 불리해졌다. 여기에 테슬라는 연간 95만 대를 생산하며 전체 생산량의 절반을 차지하는 중국 상하이 기가팩토리를 운영 중인 반면, 스페이스X는 군사·정보 목적의 위성 시스템 스타실드를 운영하는 미국의 핵심 방위산업체라는 점이 결정적인 걸림돌로 작용했다. 월스트리트저널과 블룸버그는 2026년 7지와 11월에 테슬라 경영진이 합병에 대비해 상하이 공장의 분사, 매각, 폐쇄 등 중국 사업 분리 방안을 준비하라는 지시를 받았다고 보도했다.\n\n현재 테슬라의 핵심 현금 창출원인 중국 사업을 분리할 경우 기업가치 산정이 불가능해지며, 미국 국가안보 기밀을 다루는 방산업체와 중국에 대규모 시설을 둔 기업의 결합은 양국 모두에게 받아들이기 힘든 시나리오다. 결국 이번 거래는 단순한 가격 협상의 문제를 넘어 미중 패권 경쟁 속 국가안보적 이해관계가 해소되지 않는 한 성사되기 어려운 구조적 한계를 드러냈다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-08T20:07:42.117651Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

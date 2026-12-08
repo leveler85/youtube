@@ -1,0 +1,19 @@
+{
+  "video_id": "SKe44rZfUUw",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "(실시간) 엔비디아 10-Q 재무재표 수요일도 연기 추정 | AI 관련주 반등 | 10년물 국채 입찰 | 미국 증시 실시간",
+  "published_at": "2026-12-08T07:07:35Z",
+  "video_url": "https://www.youtube.com/watch?v=SKe44rZfUUw",
+  "thumbnail_url": "https://i.ytimg.com/vi/SKe44rZfUUw/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-08T20:07:22.866815Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
