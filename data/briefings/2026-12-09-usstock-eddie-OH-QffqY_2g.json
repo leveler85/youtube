@@ -1,0 +1,19 @@
+{
+  "video_id": "OH-QffqY_2g",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "폭락이냐 연말 랠리냐? 앞으로 48시간, 미국 증시를 뒤흔들 5가지 변수",
+  "published_at": "2026-12-09T02:28:44Z",
+  "video_url": "https://www.youtube.com/watch?v=OH-QffqY_2g",
+  "thumbnail_url": "https://i.ytimg.com/vi/OH-QffqY_2g/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-09T23:12:27.871752Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "KbX7X8AzCAs",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "12월 FOMC 금리 인상 분수령. 반도체 목표가 하향의 진실 (26.12.08 촬영) [이선엽대표/AFW파트너스]",
+  "published_at": "2026-12-09T07:55:22Z",
+  "video_url": "https://www.youtube.com/watch?v=KbX7X8AzCAs",
+  "thumbnail_url": "https://i.ytimg.com/vi/KbX7X8AzCAs/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-09T23:12:21.462423Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

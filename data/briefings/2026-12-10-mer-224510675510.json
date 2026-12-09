@@ -1,0 +1,19 @@
+{
+  "video_id": "224510675510",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "연준과 워시의 매파본능이 나왔다 (feat 점도표와 중립금리)",
+  "published_at": "2026-12-09T21:45:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224510675510",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMTQz/MDAxNzk2ODUxODQ3Njg3.7PMLXb_-cS7vgRjw-dSc8lcuB-0GvWwG2sNsvS7BMQsg.rVslh44Ke2a8WtBHAi8e0fEj282VX_BVroDLCIBRXGQg.JPEG/v4efnotk.jpg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**연준의 매파적 전환과 중립금리 상승**\n\n연방준비제도는 기준금리를 0.25%포인트 인상하여 4.00~4.25%로 조정한 가운데, 점도표와 중립금리 전망을 통해 강한 매파적 본능을 드러냈다. 미국 경제가 예상보다 견조한 성장세를 보이고 인플레이션 압력이 경제 전반에 확산되면서, 연준은 향후 금리 인하 기대를 차단하고 긴축 기조를 유지하겠다는 입장을 분명히 했다.\n\n이번 FOMC 점도표에 참여한 18명의 연준 인사 중 9명은 내년 두 차례, 8명은 세 차례의 금리 인상을 전망했으며, 세 차례 인상 시 미국 기준금리 상단은 5%에 도달하게 된다. 연준은 올해 경제성장률 전망을 기존 2.3%에서 2.9%로 상향 조정했으며, 케빈 워시의 기자회견에 따르면 개인소비지출 물가지수 구성 항목 중 52%가 연간 3% 이상의 상승률을 기록해 물가 상승 압력이 광범위하게 퍼져 있다. 물가 목표치인 2% 복귀는 2029년이 되어서야 가능할 것으로 전망되며, 장기 중립금리 추정치는 올해 9월 3.2%에서 이번에 3.4%까지 올라갔다. 현재 기준금리 중간값인 4.125%와 상승한 중립금리 간의 격차가 0.725%포인트로 좁혀짐에 따라, 기존의 긴축 강도가 생각만큼 강력하지 않았음이 드러났다.\n\n높아진 중립금리는 향후 금리를 인하하더라도 과거 수준만큼 내리기 어려움을 시사하며, 고금리 장기화는 위험자산 선호를 위축시키는 요인으로 작용한다. 한국의 기준금리가 3.25%인 상황에서 한미 금리차가 1.00%포인트로 벌어졌고, 한국은행이 미국의 금리 인상 기조를 따르지 못할 경우 자본 유출과 원화 약세 압력이 심화될 수 있다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-09T23:12:32.214236Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "aKm5av1bB_k",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "결국 금리가 모든 것을 결정한다",
+  "published_at": "2026-12-09T14:15:38Z",
+  "video_url": "https://www.youtube.com/watch?v=aKm5av1bB_k",
+  "thumbnail_url": "https://i.ytimg.com/vi/aKm5av1bB_k/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-09T23:12:20.660997Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

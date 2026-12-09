@@ -1,0 +1,19 @@
+{
+  "video_id": "0KamabcHDrc",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "주문 대기만 5년. 금값된 가스터빈 날개. 금리에 묶인 빅테크 1000조 투자의 딜레마 [2부] (COR산업전략연구원 권효재 대표(서울대 겸임 교수))",
+  "published_at": "2026-12-09T12:25:34Z",
+  "video_url": "https://www.youtube.com/watch?v=0KamabcHDrc",
+  "thumbnail_url": "https://i.ytimg.com/vi/0KamabcHDrc/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-09T23:12:21.040925Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

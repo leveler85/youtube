@@ -1,0 +1,19 @@
+{
+  "video_id": "-2CmSWwXTGY",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "가치투자의 대가 워런 버핏 96세로 별세",
+  "published_at": "2026-12-09T11:29:38Z",
+  "video_url": "https://www.youtube.com/watch?v=-2CmSWwXTGY",
+  "thumbnail_url": "https://i.ytimg.com/vi/-2CmSWwXTGY/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-09T23:12:17.312301Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
