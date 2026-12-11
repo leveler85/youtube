@@ -1,0 +1,19 @@
+{
+  "video_id": "ee9_yWRNjlA",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "급제동 걸린 다올·유진 M&A. 50%+1주 의무공개매수 법안의 적나라한 허점 (김상훈 / 언더스탠딩 기자)",
+  "published_at": "2026-12-10T07:55:04Z",
+  "video_url": "https://www.youtube.com/watch?v=ee9_yWRNjlA",
+  "thumbnail_url": "https://i.ytimg.com/vi/ee9_yWRNjlA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-11T01:16:30.101398Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

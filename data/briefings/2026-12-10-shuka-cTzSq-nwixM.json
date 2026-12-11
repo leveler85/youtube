@@ -1,0 +1,19 @@
+{
+  "video_id": "cTzSq-nwixM",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "이삭토스트 화제로 인해 관련주 등장?",
+  "published_at": "2026-12-10T09:52:56Z",
+  "video_url": "https://www.youtube.com/watch?v=cTzSq-nwixM",
+  "thumbnail_url": "https://i.ytimg.com/vi/cTzSq-nwixM/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-11T01:16:26.565665Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

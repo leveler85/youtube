@@ -1,0 +1,19 @@
+{
+  "video_id": "LdSgL40skGs",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[한순구의 노벨경제학 4부] 무임승차 잡으려다 월급만 2배로 뛰는 이유. 성과급제 도입하면 에이스 직원부터 도망간다 (연세대 경제학부 한순구 교수)",
+  "published_at": "2026-12-10T12:25:01Z",
+  "video_url": "https://www.youtube.com/watch?v=LdSgL40skGs",
+  "thumbnail_url": "https://i.ytimg.com/vi/LdSgL40skGs/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-11T01:16:29.786887Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

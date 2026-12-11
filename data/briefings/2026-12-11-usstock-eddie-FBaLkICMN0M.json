@@ -1,0 +1,19 @@
+{
+  "video_id": "FBaLkICMN0M",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "(12/10/26, 목) 소비자물가지수 CPI 발표 | FOMC 이후, 매파 연준 위원들 | 엔비디아 10-Q 제출 완료 | 젠슨 황, 비공개 청문회 | 미국 증시 실시간",
+  "published_at": "2026-12-10T23:40:35Z",
+  "video_url": "https://www.youtube.com/watch?v=FBaLkICMN0M",
+  "thumbnail_url": "https://i.ytimg.com/vi/FBaLkICMN0M/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-11T01:16:32.688725Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

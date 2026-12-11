@@ -1,0 +1,19 @@
+{
+  "video_id": "PancyemuyD4",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "나스닥 장마감 후 급락! 지금 AI 투자에 심각한 문제가 생겼습니다",
+  "published_at": "2026-12-10T07:07:17Z",
+  "video_url": "https://www.youtube.com/watch?v=PancyemuyD4",
+  "thumbnail_url": "https://i.ytimg.com/vi/PancyemuyD4/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-11T01:16:33.065247Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "VSQ0z7HI9cs",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "'생존매수' 열풍의 결과 급등한 지역들",
+  "published_at": "2026-12-10T10:02:10Z",
+  "video_url": "https://www.youtube.com/watch?v=VSQ0z7HI9cs",
+  "thumbnail_url": "https://i.ytimg.com/vi/VSQ0z7HI9cs/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-11T01:16:26.217884Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
