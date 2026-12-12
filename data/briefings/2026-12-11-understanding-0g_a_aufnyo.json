@@ -1,0 +1,19 @@
+{
+  "video_id": "0g_a_aufnyo",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "미국과 중국 갈등이 길어질수록 돈 버는 나라. 수출 80%를 외국기업에 기댄 베트남의 기회와 함정 (연세대 디지털통상연구센터 고영경 교수)",
+  "published_at": "2026-12-11T07:55:06Z",
+  "video_url": "https://www.youtube.com/watch?v=0g_a_aufnyo",
+  "thumbnail_url": "https://i.ytimg.com/vi/0g_a_aufnyo/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-12T01:17:43.857442Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

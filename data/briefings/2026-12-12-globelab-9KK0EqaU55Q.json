@@ -1,0 +1,19 @@
+{
+  "video_id": "9KK0EqaU55Q",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "제2차 세계대전 이후 최대 변화를 맞이한 독일 [지구본 뉴스룸]",
+  "published_at": "2026-12-11T23:00:33Z",
+  "video_url": "https://www.youtube.com/watch?v=9KK0EqaU55Q",
+  "thumbnail_url": "https://i.ytimg.com/vi/9KK0EqaU55Q/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-12T01:17:45.711317Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

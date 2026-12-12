@@ -1,0 +1,19 @@
+{
+  "video_id": "pXtGAyyOmA4",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "CPI가 잘 나왔는데 미국 증시는 왜 무너졌을까?",
+  "published_at": "2026-12-11T02:08:05Z",
+  "video_url": "https://www.youtube.com/watch?v=pXtGAyyOmA4",
+  "thumbnail_url": "https://i.ytimg.com/vi/pXtGAyyOmA4/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-12T01:17:50.562315Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

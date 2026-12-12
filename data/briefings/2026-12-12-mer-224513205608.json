@@ -1,0 +1,19 @@
+{
+  "video_id": "224513205608",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "네타냐후의 역전과 아이젠코트 재역전, 흥미로운 이스라엘 총리선출",
+  "published_at": "2026-12-11T23:11:50Z",
+  "video_url": "https://blog.naver.com/ranto28/224513205608",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMTJfMTkw/MDAxNzk3MDI5NjI3NDYy.ZjG4IkKzrMVsYJwibBav8iRjepq3o6N9Ufh_prHK54gg.xsIGkuZcFew8us3CD4vXoCSVlGDGeGqdkbynCx0PoIAg.PNG/image.png?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**이스라엘 정권 교체와 아이젠코트 총리 취임**\n\n2026년 12월 10일 이스라엘 의회 신임투표를 통해 19년간 집권한 네타냐후가 물러나고 아이젠코트가 제15대 총리로 취임했다. 이번 총리 선출 과정은 막판까지 표결 이탈과 극적인 합종연횡이 반복되며 치열한 접전 끝에 이루어졌다. 신임 총리인 아이젠코트는 단순한 평화주의자가 아니라 철저한 현실주의적 안보관을 지닌 인물이다.\n\n아이젠코트 진영은 초기 48석으로 시작했으나 네타냐후의 공작으로 45석까지 줄어들었다가, 하레디 정당 UTJ와 아랍계 정당 라암의 지지를 이끌어내며 최종 찬성 58표, 반대 50표, 기권 11표로 승리했다. 18세에 입대해 참모총장까지 오른 그는 적에게 감당하기 힘든 피해를 주어 전쟁을 억제하는 다히야 독트린과, 전면전 전이라도 평상시에 위협을 억제하는 전쟁 사이의 전쟁 전략을 입안했다. 2016년 제압된 팔레스타인 공격자를 쏜 병사를 유죄 처판한 바 있으며, 2023년 가자지구에서 사망한 아들의 추모행사에서 병역 원칙을 강조했다. 이란 핵무기 저지에는 동의하지만 정권 붕괴 자체를 목표로 삼는 네타냐후와 달리 현실적 통제를 중시한다.\n\n네타냐후의 퇴임과 맞물려 미국 하원도 2026년 12월 10일 찬성 213표, 반대 208표로 이란전쟁 종전 결의안을 통과시키며 중동 정세에 변화를 예고하고 있다. 41년간 군인으로 살아온 아이젠코트가 하레디 병역 갈등과 복잡한 연립정부를 어떻게 이끌어갈지가 향후 주요 관전 포인트다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-12T01:17:55.472833Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

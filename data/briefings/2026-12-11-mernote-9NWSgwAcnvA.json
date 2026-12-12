@@ -1,0 +1,19 @@
+{
+  "video_id": "9NWSgwAcnvA",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "워런 버핏의 마지막 인터뷰, 96년 동안 지킨 원칙과 3,800억 달러 현금",
+  "published_at": "2026-12-11T08:37:43Z",
+  "video_url": "https://www.youtube.com/watch?v=9NWSgwAcnvA",
+  "thumbnail_url": "https://i.ytimg.com/vi/9NWSgwAcnvA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-12T01:17:47.683610Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

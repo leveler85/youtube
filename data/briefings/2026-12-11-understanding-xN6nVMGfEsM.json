@@ -1,0 +1,19 @@
+{
+  "video_id": "xN6nVMGfEsM",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "주가 끌어내리는 금리라는 중력",
+  "published_at": "2026-12-11T14:15:39Z",
+  "video_url": "https://www.youtube.com/watch?v=xN6nVMGfEsM",
+  "thumbnail_url": "https://i.ytimg.com/vi/xN6nVMGfEsM/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-12T01:17:42.846241Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
