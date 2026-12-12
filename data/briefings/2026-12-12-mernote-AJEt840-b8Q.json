@@ -1,0 +1,19 @@
+{
+  "video_id": "AJEt840-b8Q",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "속보! 日 대마도 마운자로 택배 끊겼다..약 사러 바다 건너던 한국인들 발 묶인 현상황 / 같은 약이 일본선 반값도 안 되는 속사정…",
+  "published_at": "2026-12-12T08:43:01Z",
+  "video_url": "https://www.youtube.com/watch?v=AJEt840-b8Q",
+  "thumbnail_url": "https://i.ytimg.com/vi/AJEt840-b8Q/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-12T23:50:20.062366Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

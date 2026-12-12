@@ -1,0 +1,19 @@
+{
+  "video_id": "Ex1oAlrq0jM",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "고금리인데 돈은 더 풀린다. 한국이 처음 겪는 '고통화·고금리' 시대 돈의 흐름 (손진석/조선일보 기자)",
+  "published_at": "2026-12-12T11:55:38Z",
+  "video_url": "https://www.youtube.com/watch?v=Ex1oAlrq0jM",
+  "thumbnail_url": "https://i.ytimg.com/vi/Ex1oAlrq0jM/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-12T23:50:12.009931Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

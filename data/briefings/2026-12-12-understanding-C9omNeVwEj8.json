@@ -1,0 +1,19 @@
+{
+  "video_id": "C9omNeVwEj8",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "물고기 실험으로 밝혀낸 엄마와 아빠의 육아 포기 전략. 육아 게을러진 배우자의 몫 다 채우면 평생 독박 쓴다 (이화여대 에코과학부 장이권 교수) [동물의 사생활 2부]",
+  "published_at": "2026-12-12T05:55:04Z",
+  "video_url": "https://www.youtube.com/watch?v=C9omNeVwEj8",
+  "thumbnail_url": "https://i.ytimg.com/vi/C9omNeVwEj8/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-12T23:50:12.480402Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "rf4jGjNm0H8",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "확실하게 망한 것 같은 글로벌 조별과제",
+  "published_at": "2026-12-12T11:38:50Z",
+  "video_url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
+  "thumbnail_url": "https://i.ytimg.com/vi/rf4jGjNm0H8/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-12T23:50:05.364843Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

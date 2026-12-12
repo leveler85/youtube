@@ -1,0 +1,19 @@
+{
+  "video_id": "SLVGgfQmQUs",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "\"이게 같은 나라..?\" 중국은 수도가 더 촌스러운 진짜 이유 f. 박민희 기자 [지구본 초대석]",
+  "published_at": "2026-12-12T23:00:18Z",
+  "video_url": "https://www.youtube.com/watch?v=SLVGgfQmQUs",
+  "thumbnail_url": "https://i.ytimg.com/vi/SLVGgfQmQUs/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-12T23:50:17.473715Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
