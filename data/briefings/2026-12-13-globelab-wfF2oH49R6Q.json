@@ -1,0 +1,19 @@
+{
+  "video_id": "wfF2oH49R6Q",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "벤츠 노조는 왜 임금 인상 없이 주 2시간 반 더 일하기로 했을까?",
+  "published_at": "2026-12-13T12:00:01Z",
+  "video_url": "https://www.youtube.com/watch?v=wfF2oH49R6Q",
+  "thumbnail_url": "https://i.ytimg.com/vi/wfF2oH49R6Q/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-13T23:35:25.714928Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

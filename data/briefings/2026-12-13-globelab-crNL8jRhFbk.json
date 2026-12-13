@@ -1,0 +1,19 @@
+{
+  "video_id": "crNL8jRhFbk",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "벤츠 한 대당 인건비가 독일의 4분의 1인 헝가리 공장",
+  "published_at": "2026-12-13T08:01:49Z",
+  "video_url": "https://www.youtube.com/watch?v=crNL8jRhFbk",
+  "thumbnail_url": "https://i.ytimg.com/vi/crNL8jRhFbk/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-13T23:35:25.987661Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

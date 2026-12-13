@@ -1,0 +1,19 @@
+{
+  "video_id": "7CVPyiXARvI",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "음(-)의 임금이라는 말 처음 들어봐요; 인센티브의 유무는 '당근과 채찍'이 아니라 '당근과 당근'이다",
+  "published_at": "2026-12-13T14:15:17Z",
+  "video_url": "https://www.youtube.com/watch?v=7CVPyiXARvI",
+  "thumbnail_url": "https://i.ytimg.com/vi/7CVPyiXARvI/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-13T23:35:20.865845Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "cOGyej6DUvM",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "태도에 동의하는 사람만 남긴다. 오래가는 공간의 숨은 공식 [양진석의 공간 2부] 양진석 건축가",
+  "published_at": "2026-12-13T11:55:15Z",
+  "video_url": "https://www.youtube.com/watch?v=cOGyej6DUvM",
+  "thumbnail_url": "https://i.ytimg.com/vi/cOGyej6DUvM/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-13T23:35:21.138462Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

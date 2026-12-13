@@ -1,0 +1,19 @@
+{
+  "video_id": "MVF7kHqeTlU",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "한국과 일본, 벤츠가 더 많이 등록된 나라는?",
+  "published_at": "2026-12-13T03:00:45Z",
+  "video_url": "https://www.youtube.com/watch?v=MVF7kHqeTlU",
+  "thumbnail_url": "https://i.ytimg.com/vi/MVF7kHqeTlU/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-13T23:35:26.257395Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
