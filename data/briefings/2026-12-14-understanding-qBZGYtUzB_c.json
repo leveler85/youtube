@@ -1,0 +1,19 @@
+{
+  "video_id": "qBZGYtUzB_c",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "2026년 노벨경제학상 완전 해부. 말 한마디로 금리 움직이는 중앙은행의 공식 (김나영/경제전문작가)",
+  "published_at": "2026-12-14T12:25:35Z",
+  "video_url": "https://www.youtube.com/watch?v=qBZGYtUzB_c",
+  "thumbnail_url": "https://i.ytimg.com/vi/qBZGYtUzB_c/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-15T04:41:58.901046Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

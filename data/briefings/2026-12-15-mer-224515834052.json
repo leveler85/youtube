@@ -1,0 +1,19 @@
+{
+  "video_id": "224515834052",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "연준이 다시 돈을 푸는 이유가 뭘까? (feat 유동성, RMP)",
+  "published_at": "2026-12-14T15:10:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224515834052",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMTRfODAg/MDAxNzk3MjMxNjc1NDYw.Leys5eSFbyYjeoDV6ZRGLr5Z-O1jI3ksHkNpY3i650Ug.vyTLiffkB_kpFvFPBBLiqefuv31z1fivlRi1czbLfpog.PNG/image.png?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**연준의 RMP 재개와 유동성 공급**\n\n연준이 금리를 올리면서도 단기국채 매입을 통해 다시 돈을 풀기로 결정한 것은 2019년과 같은 단기자금시장 경색을 사전에 차단하기 위한 조치다. 양적완화가 경기 부양과 장기금리 안정을 목적으로 장기국채와 주택저당증권을 대규모로 매입하는 것인 반면, 이번에 재개된 지급준비금 관리 매입은 금융시장의 원활한 자금 결제를 위해 단기국채를 사들여 최소한의 유동성 윤활유를 공급하는 성격을 갖는다.\n\n2026년 11월 말 대표적인 단기 자금시장 금리인 SOFR는 4.03%까지 상승해 연준이 지급준비금에 지급하는 이자율인 IORB 3.90%와의 격차가 0.13퍼센트포인트까지 벌어졌고, 상설레포제도를 통한 차입 규모도 11월 27일과 30일 이틀간 650억 달러에 달해 최근 1년간 최대치를 기록했다. 이에 뉴욕연은은 2026년 12월 12일, 12월 14일부터 2027년 1월 14일까지 100억 달러의 단기국채를 추가 매입하는 지급준비금 관리 매입 재개를 발표했다. 이는 코로나 시기 매월 1,200억 달러를 풀었던 양적완화에 비하면 12분의 1 수준에 불과하지만, 금융회사가 현금 확보를 위해 자산을 급하게 매각해야 하는 위험을 줄이고 장기금리 상승 압력을 완화하는 효과를 낸다.\n\n이번 조치는 아직 대규모 통화 완화로 전환하는 것이 아니라 금융시장의 필수적인 자금 부족 신호에 대응하는 국면임을 보여준다. 향후 월 100억 달러 규모로 시작된 지급준비금 관리 매입의 추이가 어떻게 확장되는지가 자금시장 안정과 통화정책 방향을 가늠할 핵심 관전 포인트다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-15T04:42:17.610080Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

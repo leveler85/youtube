@@ -1,0 +1,19 @@
+{
+  "video_id": "8v6IGo-qLr8",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "머스크가 K-주식시장에서 배워야 하는 것",
+  "published_at": "2026-12-15T04:41:51.690296Z",
+  "video_url": "https://www.youtube.com/watch?v=8v6IGo-qLr8",
+  "thumbnail_url": "https://i.ytimg.com/vi/8v6IGo-qLr8/hqdefault.jpg",
+  "duration_seconds": 1791,
+  "discovery_source": "ytdlp_catchup",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-15T04:41:52.305435Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

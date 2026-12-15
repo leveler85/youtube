@@ -1,0 +1,19 @@
+{
+  "video_id": "muMfIMNFqjw",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "새 칩 나올수록 GPU 담보 가치 녹는다. AI 순환금융 채권 투자 논란. 신용등급 부풀려 미국 보험사 114조 빨아 들여 은퇴자산 우려 (언더스탠딩 백종훈 기자)",
+  "published_at": "2026-12-14T07:55:17Z",
+  "video_url": "https://www.youtube.com/watch?v=muMfIMNFqjw",
+  "thumbnail_url": "https://i.ytimg.com/vi/muMfIMNFqjw/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-15T04:41:59.460578Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

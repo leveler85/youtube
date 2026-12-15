@@ -1,0 +1,19 @@
+{
+  "video_id": "-VwAYvm51WE",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "미국의 전략자산 ‘엔비디아 블랙웰’을 중국으로 빼돌린 방법 [지구본 뉴스룸]",
+  "published_at": "2026-12-15T04:42:03.262767Z",
+  "video_url": "https://www.youtube.com/watch?v=-VwAYvm51WE",
+  "thumbnail_url": "https://i.ytimg.com/vi/-VwAYvm51WE/hqdefault.jpg",
+  "duration_seconds": 2255,
+  "discovery_source": "ytdlp_catchup",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-15T04:42:04.421140Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

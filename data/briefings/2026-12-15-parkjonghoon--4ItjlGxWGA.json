@@ -1,0 +1,19 @@
+{
+  "video_id": "-4ItjlGxWGA",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "역대 1위 폭등, 어디까지 오를까? (박종훈의 지식한방)",
+  "published_at": "2026-12-15T04:41:48.616532Z",
+  "video_url": "https://www.youtube.com/watch?v=-4ItjlGxWGA",
+  "thumbnail_url": "https://i.ytimg.com/vi/-4ItjlGxWGA/hqdefault.jpg",
+  "duration_seconds": 1593,
+  "discovery_source": "ytdlp_catchup",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-15T04:41:49.601889Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

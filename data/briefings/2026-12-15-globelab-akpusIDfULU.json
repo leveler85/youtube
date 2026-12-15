@@ -1,0 +1,19 @@
+{
+  "video_id": "akpusIDfULU",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "미중 AI 패권 경쟁에 가려진 진짜 권력의 탄생 [지구본 도서관]",
+  "published_at": "2026-12-15T04:42:03.261740Z",
+  "video_url": "https://www.youtube.com/watch?v=akpusIDfULU",
+  "thumbnail_url": "https://i.ytimg.com/vi/akpusIDfULU/hqdefault.jpg",
+  "duration_seconds": 2143,
+  "discovery_source": "ytdlp_catchup",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-15T04:42:03.883671Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

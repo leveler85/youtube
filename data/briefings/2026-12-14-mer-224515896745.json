@@ -1,0 +1,19 @@
+{
+  "video_id": "224515896745",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "[2026 마이 블로그 리포트] 데이터로 엮어보는 내 블로그 책",
+  "published_at": "2026-12-14T08:45:06Z",
+  "video_url": "https://blog.naver.com/ranto28/224515896745",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMTRfNzcg/MDAxNzk3MjM3OTA1NTI5.SIBDe-IAnKxI7dWzpFGVrezNuSIRQ8rkFdEPlmIEEaIg.CWGY6lHn_0_3EBHok-d74-e__364eTkwz4eRpnYvQ90g.PNG/image.png?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**메르의 블로그 운영 성과와 철학**\n\n메르의 블로그는 화려한 외형 대신 충성도 높은 단골손님을 기반으로 운영되는 오래된 동네 맛집 같은 공간을 지향한다. 상식과 다른 일이 수시로 일어나고 파편이 어디로 튈지 모르는 험난한 한국 시장을 독자들과 함께 걸어가는 동료 관계를 형성하고 있다. 블로그는 검색 유입보다 직접 검색해 찾아오는 재방문 고객 중심의 단골장사라는 점을 분명히 한다.\n\n네이버가 공개한 2026 마이 블로그 리포트에 따르면, 지난 365일 동안 총 808편의 글을 발행해 하루 평균 2편 이상을 꾸준히 기록했다. 연간 방문객은 408만 명으로 하루 평균 약 10만 명이 방문했으며, 유입 경로 분석 결과 검색어 유입보다 메르의 블로그를 직접 검색해 들어오는 경우가 많았다. 이웃의 연령대 분포는 30대가 가장 많았고 이어 40대, 50대, 20대 순으로 나타났다.\n\n험난한 시장 환경 속에서 신뢰할 수 있는 동료 같은 독자들과 함께 장기적으로 소통하는 블로그의 가치가 더욱 커지고 있다. 향후에도 화려한 마케팅 대신 꾸준한 콘텐츠 생산과 단골 독자들과의 결속력을 바탕으로 차별화된 입지를 유지할 것이다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-15T04:42:21.384762Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
