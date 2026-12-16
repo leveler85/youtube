@@ -1,0 +1,19 @@
+{
+  "video_id": "aY7E4RVPXd4",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "엔비디아 늦게 낸 보고서에 적힌 한 줄..오픈AI가 못 내면 대신 갚겠다 반도체 팔려고 남의 빚까지 떠안은 속사정",
+  "published_at": "2026-12-16T08:14:55Z",
+  "video_url": "https://www.youtube.com/watch?v=aY7E4RVPXd4",
+  "thumbnail_url": "https://i.ytimg.com/vi/aY7E4RVPXd4/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T18:44:46.945480Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

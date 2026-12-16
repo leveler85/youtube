@@ -1,0 +1,19 @@
+{
+  "video_id": "k4KLQTgj63A",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "주가 하락을 경고했던 제가 2년을 기회로 보는 이유 (박종훈의 지식한방)",
+  "published_at": "2026-12-16T10:30:18Z",
+  "video_url": "https://www.youtube.com/watch?v=k4KLQTgj63A",
+  "thumbnail_url": "https://i.ytimg.com/vi/k4KLQTgj63A/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T18:44:31.760083Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

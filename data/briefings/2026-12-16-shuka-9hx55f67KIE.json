@@ -1,0 +1,19 @@
+{
+  "video_id": "9hx55f67KIE",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "아시아 이민자 사망사건으로 도마 위에 오른 촉법소년 제도",
+  "published_at": "2026-12-16T11:26:04Z",
+  "video_url": "https://www.youtube.com/watch?v=9hx55f67KIE",
+  "thumbnail_url": "https://i.ytimg.com/vi/9hx55f67KIE/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T18:44:34.180999Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

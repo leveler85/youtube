@@ -1,0 +1,19 @@
+{
+  "video_id": "kLvnTlgufUQ",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "엘살바도르, 살인율이 떨어졌는데 왜 논란일까?",
+  "published_at": "2026-12-14T10:40:46Z",
+  "video_url": "https://www.youtube.com/watch?v=kLvnTlgufUQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/kLvnTlgufUQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T18:44:44.635781Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

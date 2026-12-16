@@ -1,0 +1,19 @@
+{
+  "video_id": "l4kb7ltQ9qQ",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "(실시간) 반등하는 증시, 지속 가능할까? | 소매판매, 글로벌 PMI 지표 | 연준 연설: 보우먼 | 미국 증시 실시간",
+  "published_at": "2026-12-16T06:07:58Z",
+  "video_url": "https://www.youtube.com/watch?v=l4kb7ltQ9qQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/l4kb7ltQ9qQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T18:44:48.796721Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
