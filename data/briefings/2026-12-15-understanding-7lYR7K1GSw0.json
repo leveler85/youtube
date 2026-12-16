@@ -1,0 +1,19 @@
+{
+  "video_id": "7lYR7K1GSw0",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[한순구의 노벨경제학 5부] \"정의·도덕·윤리는 금지어입니다\" 형벌·판결·배상에서 나라를 부자로 만드는 냉정한 법칙 (연세대 경제학과 한순구 교수)",
+  "published_at": "2026-12-15T12:25:31Z",
+  "video_url": "https://www.youtube.com/watch?v=7lYR7K1GSw0",
+  "thumbnail_url": "https://i.ytimg.com/vi/7lYR7K1GSw0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T03:33:32.786930Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

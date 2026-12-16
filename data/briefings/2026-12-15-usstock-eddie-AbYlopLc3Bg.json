@@ -1,0 +1,19 @@
+{
+  "video_id": "AbYlopLc3Bg",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "(12/14/26, 월) 트럼프-시진핑 G20 회담 | 지난주 유가 -5% 하락 후 증시 소폭 반등 | 실적발표: 오라클 | 미국 증시 실시간",
+  "published_at": "2026-12-14T23:38:59Z",
+  "video_url": "https://www.youtube.com/watch?v=AbYlopLc3Bg",
+  "thumbnail_url": "https://i.ytimg.com/vi/AbYlopLc3Bg/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T03:33:46.313573Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

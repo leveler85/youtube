@@ -1,0 +1,19 @@
+{
+  "video_id": "eWecZQo_Hsw",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "19년 권력에서 내려간 네타냐후 전 총리",
+  "published_at": "2026-12-15T09:05:39Z",
+  "video_url": "https://www.youtube.com/watch?v=eWecZQo_Hsw",
+  "thumbnail_url": "https://i.ytimg.com/vi/eWecZQo_Hsw/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T03:33:28.972700Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

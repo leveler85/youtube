@@ -1,0 +1,19 @@
+{
+  "video_id": "chDzTmEywX8",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "상가 재건축 빨간불 은마 아파트 뒤집어졌습니다 (언더스탠딩 장순원 기자)",
+  "published_at": "2026-12-15T07:55:23Z",
+  "video_url": "https://www.youtube.com/watch?v=chDzTmEywX8",
+  "thumbnail_url": "https://i.ytimg.com/vi/chDzTmEywX8/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T03:33:33.119685Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

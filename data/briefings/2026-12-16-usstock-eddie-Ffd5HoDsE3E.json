@@ -1,0 +1,19 @@
+{
+  "video_id": "Ffd5HoDsE3E",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "(12/15/26, 화) 11월 PPI 생산자물가지수 발표 | G20 정상회담 폐회식 | 미국 은행 약세장 돌입 | 비트코인 4만 달러 근접 | 미국 증시 실시간",
+  "published_at": "2026-12-15T22:48:59Z",
+  "video_url": "https://www.youtube.com/watch?v=Ffd5HoDsE3E",
+  "thumbnail_url": "https://i.ytimg.com/vi/Ffd5HoDsE3E/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T03:33:45.956929Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

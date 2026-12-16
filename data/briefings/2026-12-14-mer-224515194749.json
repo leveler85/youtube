@@ -1,0 +1,19 @@
+{
+  "video_id": "224515194749",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "피클 이야기",
+  "published_at": "2026-12-14T02:00:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224515194749",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMTRfNjYg/MDAxNzk3MjA3MTMzMzg2.aVc8xPfH3JSMn28uC8gLjvzv9TPv7zatvcn1BcgfV74g.rw5y1kYf-fgu4KCu18clx5OMYxM-GACABjyxO_yeb6Ag.JPEG/vikl68qr.jpg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**미국과 한국의 피클 열풍과 AI 비서**\n\n단맛에 지친 신세대가 신맛이나 매운맛을 찾으면서 미국에서는 피클 맛 감자칩, 팝콘부터 피클맛 치약까지 등장하는 피클 열풍이 불고 있다. 한편 한국에서는 피자 짝꿍으로 익숙한 피클과 함께, 식당 예약과 전화 업무를 대신 처리해 주는 실리콘밸리 스타트업의 AI 비서 앱 피클이 새로운 화두로 떠올르고 있다. 소비자와 기업 모두 효율성을 위해 AI를 도입하면서, 인간과 기업 간의 소통 방식에 새로운 변화와 마찰이 발생하고 있다.\n\n2026년 6월 CNN은 미국 내 피클 열풍을 보도했으며, 이는 19세기 말 유럽 유대인들이 뉴욕으로 이주하며 들여온 코셔 딜 피클과 1893년 시카고 세계박람회에서 피클 핀 100만 개를 배포해 대성공을 거둔 하인즈의 마케팅에서 기원한다. 한국에서는 1980년대 피자헛, 도미노피자, 미스터피자가 진출하면서 치즈의 느끼함을 잡기 위해 달고 새콤한 오이 피클이 기본 제공되며 대중화되었다. 최근 주목받는 AI 비서 앱 피클(Pickle, Inc.)은 1998년생 경희대 의대 휴학생인 박채근 대표가 2024년 9월 미국 델라웨어에 설립한 스타트업으로, 대표를 포함해 6명의 직원이 엔지니어 3명과 함께 운영하고 있다. 이 앱은 단순 질답을 넘어 AI가 직접 식당에 전화를 걸거나 웹사이트를 통해 예약과 주문을 대행하는 기능을 차별점으로 내세우고 있다.\n\n기업들은 비용 절감을 위해 AI로 고객을 상대하려 하지만, 고객들 역시 시간을 아끼기 위해 AI를 통해 고객센터에 전화를 걸면서 기업들이 AI의 대리 상담을 제한하는 묘한 대치 상황이 벌어지고 있다. 소비자와 기업 모두 AI를 활용하는 과도기 속에서, 향후 고객 서비스 영역에서 인간과 AI 간의 주도권 싸움이 어떻게 전개될지 주목할 필요가 있다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-16T03:34:13.681079Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

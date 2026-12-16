@@ -1,0 +1,19 @@
+{
+  "video_id": "mPajtfPJ4ec",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "러시아와 우크라이나, 모두 전쟁터에 가면 누가 일할까?",
+  "published_at": "2026-12-16T00:59:45Z",
+  "video_url": "https://www.youtube.com/watch?v=mPajtfPJ4ec",
+  "thumbnail_url": "https://i.ytimg.com/vi/mPajtfPJ4ec/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T03:33:40.501218Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "RhC15-HI4H8",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "아이티 갱단 수장 ‘바비큐’가 전직 경찰이라고?",
+  "published_at": "2026-12-15T09:00:14Z",
+  "video_url": "https://www.youtube.com/watch?v=RhC15-HI4H8",
+  "thumbnail_url": "https://i.ytimg.com/vi/RhC15-HI4H8/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T03:33:40.853713Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

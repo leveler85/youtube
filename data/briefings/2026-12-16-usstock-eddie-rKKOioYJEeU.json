@@ -1,0 +1,19 @@
+{
+  "video_id": "rKKOioYJEeU",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "엔비디아 고점 대비 50% 폭락… 트럼프가 이번에도 직접 나설까?",
+  "published_at": "2026-12-16T00:29:58Z",
+  "video_url": "https://www.youtube.com/watch?v=rKKOioYJEeU",
+  "thumbnail_url": "https://i.ytimg.com/vi/rKKOioYJEeU/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-16T03:33:45.614676Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
