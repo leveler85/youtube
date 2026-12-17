@@ -1,0 +1,19 @@
+{
+  "video_id": "uQhLqrhcYIA",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "러시아군 전사자 수가 소름 돋는 이유",
+  "published_at": "2026-12-14T02:30:36Z",
+  "video_url": "https://www.youtube.com/watch?v=uQhLqrhcYIA",
+  "thumbnail_url": "https://i.ytimg.com/vi/uQhLqrhcYIA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-17T14:56:57.982723Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

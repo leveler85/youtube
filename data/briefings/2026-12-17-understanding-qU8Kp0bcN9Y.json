@@ -1,0 +1,19 @@
+{
+  "video_id": "qU8Kp0bcN9Y",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "수입차 45%가 중국차, 3년 뒤 내구성 검증 시험대. 현대차 점유율 붕괴 경고 (압권 류종은 기자)",
+  "published_at": "2026-12-17T08:02:29Z",
+  "video_url": "https://www.youtube.com/watch?v=qU8Kp0bcN9Y",
+  "thumbnail_url": "https://i.ytimg.com/vi/qU8Kp0bcN9Y/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-17T14:56:55.713178Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

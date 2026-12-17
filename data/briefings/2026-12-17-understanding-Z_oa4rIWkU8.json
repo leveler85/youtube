@@ -1,0 +1,19 @@
+{
+  "video_id": "Z_oa4rIWkU8",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "토허제 지정과 해제, 정량기준도 위원 명단도 비공개. 연말 만료 앞둔 토지거래허가구역(토허제) 연장여부...쟁점과 전세 부작용은 (백종훈 언더스탠딩 기자)",
+  "published_at": "2026-12-17T12:25:27Z",
+  "video_url": "https://www.youtube.com/watch?v=Z_oa4rIWkU8",
+  "thumbnail_url": "https://i.ytimg.com/vi/Z_oa4rIWkU8/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-17T14:56:55.387388Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

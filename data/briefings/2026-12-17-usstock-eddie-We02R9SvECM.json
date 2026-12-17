@@ -1,0 +1,19 @@
+{
+  "video_id": "We02R9SvECM",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "SOXL 20% 상승, 내일이 더 중요한 이유",
+  "published_at": "2026-12-16T23:38:12Z",
+  "video_url": "https://www.youtube.com/watch?v=We02R9SvECM",
+  "thumbnail_url": "https://i.ytimg.com/vi/We02R9SvECM/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-17T14:57:01.129704Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
