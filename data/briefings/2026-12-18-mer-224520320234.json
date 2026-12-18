@@ -1,0 +1,19 @@
+{
+  "video_id": "224520320234",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "이번 네 마녀의 날이 특별한 이유(feat 12.18일,앤트로픽,코어위브)",
+  "published_at": "2026-12-17T15:10:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224520320234",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMTdfMjQx/MDAxNzk3NDg1NjI1NjAx.4orRl92p4y0AzAcZdPqP5DieZ-OmvqGBxu2ysaUr7Osg.XXiAKoLtytbV8U-fj7JujvNNt-l6lKKJpsuodfB4MbQg.PNG/image.png?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**네 마녀의 날과 지수 교체의 충돌**\n\n미국 주식시장의 파생상품 만기일인 네 마녀의 날에 나스닥100 정기 종목 교체와 S&P500 분기 리밸런싱이 동시에 겹치면서 극심한 수급 변동성이 예고된다. 특히 이번 12월 만기일은 대규모 자금 집행과 보호예수 해제 일정이 맞물려 시장 참여자들에게 복잡한 셈법을 강제하고 있다.\n\n1982년 도입된 파생상품 동시 만기일은 차익거래 청산으로 인해 마지막 시간에 주가를 요동치게 만들었고, 거래소는 1987년 정산 기준을 시가로 변경해 충격을 분산시켰다. 2002년 개별주식선물이 추가되면서 완성된 네 마녀의 날은 2020년 거래소 폐쇄로 한동안 세 마녀로 축소되었으나 2026년 7월 재개될 예정이다. 이번 12월 만기일에는 나스닥100에 앤트로픽, 제너럴모터스, 힐튼, 킴벌리클라크, 메드라인이 새로 편입되고 코어위브와 덱스콤 등 5개 기업이 퇴출된다. 특히 앤트로픽의 경우 JP모건이 120억 달러 규모인 1억 주 이상의 매수 수요가 발생할 것으로 추정했다. 그러나 앤트로픽은 12월 15일에 첫 번째 보호예수가 해제되어 전체 발행주식의 2.2%에 해당하며 공모주식의 27%인 3억 300만 주의 매도가 가능해진다. \n\n기관 투자자들은 지수 추종 오차를 줄이기 위해 금요일 종가에 대규모 리밸런싱을 단행하려 하지만, 대규모 매수 수요와 보호예수 물량 출하가 맞물려 단순한 주가 상승을 예단하기 어렵다. 파생상품 만기, 지수 리밸런싱, 대주주 락업 해제가 복잡하게 얽힌 이번 금요일 시장이 어떤 국면을 연출할지 면밀한 관찰이 필요하다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-18T14:48:13.995266Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

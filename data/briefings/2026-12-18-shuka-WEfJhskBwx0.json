@@ -1,0 +1,19 @@
+{
+  "video_id": "WEfJhskBwx0",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "띄울 수록 손해다. 급속도로 어려워지는 저가항공사들",
+  "published_at": "2026-12-18T10:17:24Z",
+  "video_url": "https://www.youtube.com/watch?v=WEfJhskBwx0",
+  "thumbnail_url": "https://i.ytimg.com/vi/WEfJhskBwx0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-18T14:47:28.582439Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

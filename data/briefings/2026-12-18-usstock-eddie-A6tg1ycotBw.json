@@ -1,0 +1,19 @@
+{
+  "video_id": "A6tg1ycotBw",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "SOXL 25% 폭등했는데 시간외 9% 급락… 미국 증시에 무슨 일이?",
+  "published_at": "2026-12-18T07:20:13Z",
+  "video_url": "https://www.youtube.com/watch?v=A6tg1ycotBw",
+  "thumbnail_url": "https://i.ytimg.com/vi/A6tg1ycotBw/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-18T14:47:48.100527Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

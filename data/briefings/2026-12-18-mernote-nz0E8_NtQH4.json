@@ -1,0 +1,19 @@
+{
+  "video_id": "nz0E8_NtQH4",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "내 퇴직연금이 사모펀드로? 미국 401k 사태가 한국에 던지는 경고",
+  "published_at": "2026-12-18T08:05:15Z",
+  "video_url": "https://www.youtube.com/watch?v=nz0E8_NtQH4",
+  "thumbnail_url": "https://i.ytimg.com/vi/nz0E8_NtQH4/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-18T14:47:44.969408Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

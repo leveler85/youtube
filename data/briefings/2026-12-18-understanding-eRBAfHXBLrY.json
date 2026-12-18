@@ -1,0 +1,19 @@
+{
+  "video_id": "eRBAfHXBLrY",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "샌드위치 재료를 왜 내가 정해야 돼",
+  "published_at": "2026-12-18T14:15:16Z",
+  "video_url": "https://www.youtube.com/watch?v=eRBAfHXBLrY",
+  "thumbnail_url": "https://i.ytimg.com/vi/eRBAfHXBLrY/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-18T14:47:32.391411Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

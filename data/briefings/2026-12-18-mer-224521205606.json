@@ -1,0 +1,19 @@
+{
+  "video_id": "224521205606",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "이번주 국장에체크해야 할 한가지가 있다면? A/S",
+  "published_at": "2026-12-17T23:53:22Z",
+  "video_url": "https://blog.naver.com/ranto28/224521205606",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMThfMTgy/MDAxNzk3NTUxMzE5OTA2.2BJQa-Czur1qfeZa1mi1rvRqlcaUQMRha2L8THDwovkg.GC54b4PezEUj7DCmH0zevDtUVn3nQTVAI0PCrjeAxIUg.JPEG/6331220_uploaded_7250404.jpg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**마이크론 실적을 통한 국내 반도체 시장 점검**\n\n마이크론의 실적 발표는 한국의 삼성전자와 에스케이하이닉스의 4분기 실적을 미리 가늠하는 핵심 지표다. 이번 실적과 컨퍼런스콜은 메모리 반도체 호황이 아직 정점에 이르지 않았음을 보여준다. 다만 과거에 비해 가격 상승 속도 자체는 다소 완만해진 국면이다.\n\n이번 분기 마이크론의 매출은 636억 달러로 시장 컨센서스인 620억 달러를 초과했다. 매출총이익률은 당초 가이던스였던 86.25%를 상회하는 87.0%를 기록했으며, 다음 분기에도 이 수치가 유지될 것이라는 전망이 나왔다. 장기공급계약은 기존 26건에서 29건으로 늘어나며 계약 잔고가 1,500억 달러에서 1,720억 달러로 증가했다. 특히 고객 예치금은 이번 분기에만 136.6억 달러가 유입되어, 지난 회계연도 1년 동안 들어온 127.5억 달러를 한 분기 만에 넘어섰다. 실적 발표 직전에는 애플과 85억 달러 규모의 공급 약정이 공개되었으며, 마이크론은 2028년부터 버지니아 매너서스 공장에서 애플용 저전력디램을 생산할 예정이다. 반면 이번 분기 디램 가격은 10%, 낸드플래시는 20%대 초반 상승하여, 지난 분기의 디램 10% 후반 및 낸드 30대% 상승에 비해서는 가격 상승률이 낮아졌다.\n\n마이크론의 견조한 실적과 대규모 장기계약 잔고는 메모리 반도체 수요가 탄탄하다는 방증이다. 가격 상승 폭의 둔화가 호황의 종료를 의미하는지, 아니면 안정적인 장기 성장 국면으로의 진입인지를 구분하는 것이 향후 국내 증시 대응의 핵심이다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-18T14:48:02.336413Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

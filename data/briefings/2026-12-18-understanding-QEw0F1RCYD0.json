@@ -1,0 +1,19 @@
+{
+  "video_id": "QEw0F1RCYD0",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "연간 20조 신도시 강제수용의 진실. 벼락부자 노리는 기획 소송·세무조사의 함정 (보상플랫폼 최희상 대표)",
+  "published_at": "2026-12-18T12:25:11Z",
+  "video_url": "https://www.youtube.com/watch?v=QEw0F1RCYD0",
+  "thumbnail_url": "https://i.ytimg.com/vi/QEw0F1RCYD0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-18T14:47:40.660833Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
