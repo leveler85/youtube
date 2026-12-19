@@ -1,0 +1,19 @@
+{
+  "video_id": "ghonxqAeYDQ",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[언더상회] 코팅팬과 스탠팬 얼마나 다른가. 구리 품은 팬으로 달걀 조리 실험까지 (국산 '롤스보일' 최대 53% 할인 판매)",
+  "published_at": "2026-12-19T11:55:27Z",
+  "video_url": "https://www.youtube.com/watch?v=ghonxqAeYDQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/ghonxqAeYDQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-19T13:55:52.159566Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

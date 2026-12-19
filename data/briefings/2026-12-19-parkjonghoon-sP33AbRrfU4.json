@@ -1,0 +1,19 @@
+{
+  "video_id": "sP33AbRrfU4",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "환율은 언제까지 내릴까? 반드시 주목할 4가지 이벤트 (박종훈의 지식한방)",
+  "published_at": "2026-12-19T10:15:05Z",
+  "video_url": "https://www.youtube.com/watch?v=sP33AbRrfU4",
+  "thumbnail_url": "https://i.ytimg.com/vi/sP33AbRrfU4/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-19T13:55:48.490058Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

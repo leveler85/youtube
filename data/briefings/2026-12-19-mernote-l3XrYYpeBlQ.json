@@ -1,0 +1,19 @@
+{
+  "video_id": "l3XrYYpeBlQ",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "1월 1일 전세대출 막히고 '전세의 월세화' 시작된다? 은마·잠실 1만 가구 이주까지",
+  "published_at": "2026-12-19T07:20:26Z",
+  "video_url": "https://www.youtube.com/watch?v=l3XrYYpeBlQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/l3XrYYpeBlQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-19T13:55:56.349923Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
