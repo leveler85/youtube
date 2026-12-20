@@ -1,0 +1,19 @@
+{
+  "video_id": "JegD6xIB1JY",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "[슈카월드] 나스닥 급등, AI 서사는 부활하는가 / G20에서 보여준 글로벌 분열 / BBC는 살려야 하는가 / 글로벌 Top3 매출을 기록한 신세계 / 부자들의 절세 방법",
+  "published_at": "2026-12-20T11:22:07Z",
+  "video_url": "https://www.youtube.com/watch?v=JegD6xIB1JY",
+  "thumbnail_url": "https://i.ytimg.com/vi/JegD6xIB1JY/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-20T14:10:24.997796Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

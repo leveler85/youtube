@@ -1,0 +1,19 @@
+{
+  "video_id": "WhCS-fphuTg",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "우주는 왜 이렇게 정교할까, 인류원리부터 인플레이션까지 과학자의 다중우주 가설 (우주먼지 / 세종대학교 자유전공학부 지웅배 교수)",
+  "published_at": "2026-12-20T11:55:08Z",
+  "video_url": "https://www.youtube.com/watch?v=WhCS-fphuTg",
+  "thumbnail_url": "https://i.ytimg.com/vi/WhCS-fphuTg/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-20T14:10:28.588440Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

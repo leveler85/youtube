@@ -1,0 +1,19 @@
+{
+  "video_id": "2rocAWYXcWA",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "57년간 그림을 거꾸로 그린 화가, 게오르그 바젤리츠의 삶과 작품 세계 (이세라 대표)",
+  "published_at": "2026-12-20T05:55:01Z",
+  "video_url": "https://www.youtube.com/watch?v=2rocAWYXcWA",
+  "thumbnail_url": "https://i.ytimg.com/vi/2rocAWYXcWA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-20T14:10:28.889097Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
