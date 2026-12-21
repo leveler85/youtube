@@ -1,0 +1,19 @@
+{
+  "video_id": "ogFEPcmR_CE",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "(실시간) 앤트로픽, 오픈AI 모델 개발 중단 | 이번주 크리스마스 주간 총 3.5일 거래 | 아시아 시장 테크 랠리 | 미국 증시 실시간",
+  "published_at": "2026-12-21T07:31:27Z",
+  "video_url": "https://www.youtube.com/watch?v=ogFEPcmR_CE",
+  "thumbnail_url": "https://i.ytimg.com/vi/ogFEPcmR_CE/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-21T17:42:05.279724Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

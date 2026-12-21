@@ -1,0 +1,19 @@
+{
+  "video_id": "vZMXomJKevg",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "드론으로 버티는 우크라이나, 돈으로 버티는 러시아. 양쪽 모두 물러설 수 없는 진짜 이유 (임명묵 작가)",
+  "published_at": "2026-12-21T07:55:12Z",
+  "video_url": "https://www.youtube.com/watch?v=vZMXomJKevg",
+  "thumbnail_url": "https://i.ytimg.com/vi/vZMXomJKevg/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-21T17:42:00.140569Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

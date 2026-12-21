@@ -1,0 +1,19 @@
+{
+  "video_id": "XGXnk__eO4Y",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "필수라는 재생에너지 지금 얼마나 하고있나? 전세계에서 하고있다는 '탄소 전환' 재생에너지 실체 확인해봤습니다",
+  "published_at": "2026-12-21T14:15:34Z",
+  "video_url": "https://www.youtube.com/watch?v=XGXnk__eO4Y",
+  "thumbnail_url": "https://i.ytimg.com/vi/XGXnk__eO4Y/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-21T17:41:59.420842Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

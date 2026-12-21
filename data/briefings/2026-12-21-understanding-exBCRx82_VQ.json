@@ -1,0 +1,19 @@
+{
+  "video_id": "exBCRx82_VQ",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "상상이 아니었다. 현대 물리학자들이 계산해 낸 멀티버스와 평행세계의 실체 (우주먼지 / 세종대학교 지웅배 교수) [멀티버스 2부]",
+  "published_at": "2026-12-21T12:25:11Z",
+  "video_url": "https://www.youtube.com/watch?v=exBCRx82_VQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/exBCRx82_VQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-21T17:41:59.803454Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

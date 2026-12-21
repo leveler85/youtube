@@ -1,0 +1,19 @@
+{
+  "video_id": "o_G3QC34UQw",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "일제히 반등한 AI 주식들, 산타랠리가 오나?",
+  "published_at": "2026-12-21T11:50:06Z",
+  "video_url": "https://www.youtube.com/watch?v=o_G3QC34UQw",
+  "thumbnail_url": "https://i.ytimg.com/vi/o_G3QC34UQw/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-21T17:41:54.947818Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

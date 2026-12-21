@@ -1,0 +1,19 @@
+{
+  "video_id": "224525257502",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "한국이 미국에 보내는 100억달러는 어디로 갈까? (feat. AI 발전소)",
+  "published_at": "2026-12-21T15:10:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224525257502",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMjFfMjgz/MDAxNzk3ODA2MzIxNTkz.Ei2CzGaZnDGjojBduRF4Bf05HgH88wBZKbFCLi7t-XYg.uzbCsBVTnJfCkrZY_y2qVenNykWWZqaQJ8DBogGBmNAg.PNG/image.png?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**한국 대미투자 패키지 1호와 엔시날 프로젝트**\n\n한국이 약속한 3,500억 달러 규모의 대미 투자 패키지 1호 사업으로 미국 텍사스주 엔시날 지역에 초대형 가스 발전소와 AI 데이터센터를 건설하는 프로젝트 스타가 공식 발표되었다. 트럼프 정부의 에너지 정책과 빅테크 기업들의 자체 전력 조달 요구가 맞물려 추진되는 이 사업은 한국이 자금을 대고 미국 기업들이 건설과 운영을 맡는 구조로 설계되었다. 전력을 안정적으로 소비할 장기 구매 계약이 아직 확실하게 체결되지 않아 향후 수익성과 원금 회수 과정에서 상당한 불확실성이 내재되어 있다.\n\n텍사스주 웹 카운티와 라살 카운티 일대의 이글포드 셰일층에서 40년 넘게 천연가스를 생산해 온 루이스 에너지가 연료를 공급하며, 전력회사 넥스트에라 에너지가 시공과 운영을 담당한다. 총사업비 223억 달러가 투입되는 이 프로젝트는 원전 4.6기 규모의 발전소와 5GW 규모의 AI 데이터센터 단지를 2032년 완공을 목표로 하고 있다. 한국은 자금을 전액 지원하고 원금과 이자를 회수할 때까지 초기 수익을 절반씩 나누기로 했으며, 원리금 상환 이후에는 한국 몫이 10퍼센트로 줄어들고 미국이 90퍼센트를 가져가는 조건이다. 이자는 미국 국채 20년물 금리에 가산금리를 더해 지급된다.\n\n미국 국채 투자와 달리 엔시날 프로젝트는 실제 전력 판매 수익이 발생해야 원금과 이자를 회수할 수 있는 구조여서 위험 부담이 크다. 발전소 완공 시점이 6년 뒤로 남은 상황에서 전기를 비싸게 사줄 확실한 대기업 수요처인 전력구매계약이 여전히 확정되지 않은 점은 치명적 약점이다. 막대한 한국 자본이 투입되지만 손실 발생 시 안전장치가 미흡하고 장기 수익 배분 구조가 미국 측에 유리하게 기울어져 있어 냉정한 실익 검토가 요구되는 국면이다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-21T17:42:15.411158Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

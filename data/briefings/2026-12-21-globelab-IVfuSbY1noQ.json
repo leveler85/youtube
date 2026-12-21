@@ -1,0 +1,19 @@
+{
+  "video_id": "IVfuSbY1noQ",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "호주가 금을 절반 가까이 팔아버린 이유",
+  "published_at": "2026-12-20T23:00:14Z",
+  "video_url": "https://www.youtube.com/watch?v=IVfuSbY1noQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/IVfuSbY1noQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-21T17:42:03.384227Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
