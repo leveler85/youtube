@@ -1,0 +1,19 @@
+{
+  "video_id": "501fpicdf98",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "전 세계 132개 무역관이 포착한 기상천외한 2027년 세계 트렌드 [지구본 도서관]",
+  "published_at": "2026-12-22T09:00:29Z",
+  "video_url": "https://www.youtube.com/watch?v=501fpicdf98",
+  "thumbnail_url": "https://i.ytimg.com/vi/501fpicdf98/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-22T15:39:41.362670Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

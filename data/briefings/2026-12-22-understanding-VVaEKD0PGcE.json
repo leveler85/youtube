@@ -1,0 +1,19 @@
+{
+  "video_id": "VVaEKD0PGcE",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "연말 고지서 쏟아지는 초과이익 환수제. 실거래가 4배 착시 논란 (언더스탠딩 장순원 기자)",
+  "published_at": "2026-12-22T12:25:05Z",
+  "video_url": "https://www.youtube.com/watch?v=VVaEKD0PGcE",
+  "thumbnail_url": "https://i.ytimg.com/vi/VVaEKD0PGcE/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-22T15:39:38.506079Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

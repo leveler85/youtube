@@ -1,0 +1,19 @@
+{
+  "video_id": "ILP3erxBCfQ",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "스텐팬에 계란후라이? 붙어서 그거 어떻게 해",
+  "published_at": "2026-12-22T14:15:23Z",
+  "video_url": "https://www.youtube.com/watch?v=ILP3erxBCfQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/ILP3erxBCfQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-22T15:39:38.205020Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "iXBTmTh0kkM",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "혼자서 1조 버는 시대가 와도 회사가 사라지지 않는 경제학적 원리 (해담경제연구소 어예진 소장)",
+  "published_at": "2026-12-22T07:55:31Z",
+  "video_url": "https://www.youtube.com/watch?v=iXBTmTh0kkM",
+  "thumbnail_url": "https://i.ytimg.com/vi/iXBTmTh0kkM/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-22T15:39:39.075610Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

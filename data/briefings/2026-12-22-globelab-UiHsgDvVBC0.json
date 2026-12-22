@@ -1,0 +1,19 @@
+{
+  "video_id": "UiHsgDvVBC0",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "호주 중앙은행은 왜 원화를 보유할까?",
+  "published_at": "2026-12-22T01:46:46Z",
+  "video_url": "https://www.youtube.com/watch?v=UiHsgDvVBC0",
+  "thumbnail_url": "https://i.ytimg.com/vi/UiHsgDvVBC0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-22T15:39:41.622813Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
