@@ -1,0 +1,19 @@
+{
+  "video_id": "JGz_-Uim8-E",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "65%가 돈 있어도 일 하겠다고 답해. 월급 걱정 사라진 시대의 직업 (해담경제연구소 어예진 소장)",
+  "published_at": "2026-12-23T07:55:36Z",
+  "video_url": "https://www.youtube.com/watch?v=JGz_-Uim8-E",
+  "thumbnail_url": "https://i.ytimg.com/vi/JGz_-Uim8-E/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-23T15:37:25.608934Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

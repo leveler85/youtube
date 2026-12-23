@@ -1,0 +1,19 @@
+{
+  "video_id": "SPe459oln_U",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "(실시간) PCE 물가지수, GDP 발표 | 트럼프, '이란에 공격 현재 고려하고 있지 않아' 발언에 유가 하락 | 미국 증시 실시간",
+  "published_at": "2026-12-23T08:17:15Z",
+  "video_url": "https://www.youtube.com/watch?v=SPe459oln_U",
+  "thumbnail_url": "https://i.ytimg.com/vi/SPe459oln_U/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-23T15:37:33.291572Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

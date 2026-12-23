@@ -1,0 +1,19 @@
+{
+  "video_id": "7xk_uqenH6Q",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "10년 에너지 논쟁 뒤집은 합숙 공론화위. 2040년까지 원전 최소 7기 더 지어야 (언더스탠딩 김상훈 기자)",
+  "published_at": "2026-12-23T12:25:39Z",
+  "video_url": "https://www.youtube.com/watch?v=7xk_uqenH6Q",
+  "thumbnail_url": "https://i.ytimg.com/vi/7xk_uqenH6Q/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-23T15:37:25.120826Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

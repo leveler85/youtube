@@ -1,0 +1,19 @@
+{
+  "video_id": "7HyIK8qSVxo",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "\"머리까지 맑아졌다\" 이명 수술에서 시작된 중국 치매 수술, 중국 정부가 막은 이유",
+  "published_at": "2026-12-23T08:25:58Z",
+  "video_url": "https://www.youtube.com/watch?v=7HyIK8qSVxo",
+  "thumbnail_url": "https://i.ytimg.com/vi/7HyIK8qSVxo/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-23T15:37:30.702056Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
