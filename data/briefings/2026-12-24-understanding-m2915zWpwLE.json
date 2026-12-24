@@ -1,0 +1,19 @@
+{
+  "video_id": "m2915zWpwLE",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "AI 수요는 폭발하는데 금융위기가 온다? 전력 부족이 부를 데이터센터 부실과 2027년 투자 전략 (한동대 AI융합학부 김학주 교수)",
+  "published_at": "2026-12-24T14:15:21Z",
+  "video_url": "https://www.youtube.com/watch?v=m2915zWpwLE",
+  "thumbnail_url": "https://i.ytimg.com/vi/m2915zWpwLE/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-24T15:31:13.533255Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

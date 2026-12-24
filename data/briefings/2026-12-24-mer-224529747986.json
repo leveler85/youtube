@@ -1,0 +1,19 @@
+{
+  "video_id": "224529747986",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "주절주절...오늘 못하면 평생 하지 못하는 것, 블로그 조회수 1억",
+  "published_at": "2026-12-24T11:46:21Z",
+  "video_url": "https://blog.naver.com/ranto28/224529747986",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMjRfMTY1/MDAxNzk4MTEyNzU4ODUw.dEPmysb2-f4E8V6if-XvaHVipw1nsQLrEsMzmLiHUKgg.yOp2MsHAGFbgvJamViXWzmZlTqXLb4SwD3vONSngWhsg.JPEG/oyxwblpv.jpg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**239년 만의 슈퍼문과 블로그 1억 조회수**\n\n메르의 블로그는 크리스마스이브를 맞아 239년 만에 찾아온 특별한 천문 현상과 블로그 누적 방문 1억 회 달성이라는 개인적 성취를 동시에 조명한다. 오늘 밤 뜨는 보름달은 단순한 슈퍼문을 넘어 역사적 희소성을 가지며, 이는 일상에서 쉽게 지나치기 쉬운 순간들의 가치를 환기시킨다. 저자는 자연의 거대한 주기와 개인이 쌓아 올린 시간의 축적을 나란히 배치하며 삶의 특별한 단면을 기록한다.\n\n지구와 달 사이의 평균 거리는 38만 4400킬로미터이지만 타원형 궤도에 따라 35만 6천킬로미터에서 40만 7천킬로미터까지 변동한다. 가장 큰 슈퍼문은 가장 작은 마이크로문보다 지름이 14퍼센트 크고 30퍼센트 밝으며, 오늘 뜨는 달은 2018년 1월 이후 8년 만에 지구와 가장 가까운 보름달이다. 특히 크리스마스이브로 한정하면 1787년 모차르트가 아이네 클라이네 나흐트무지크를 작곡했던 해 이후 239년 만에 가장 큰 슈퍼문이 된다. 이날 이후 크리스마스이브에 이 정도로 지구와 가까운 보름달은 천문학자 계산표가 끝나는 2500년까지 다시 볼 수 없다. 이와 동시에 2022년 3월 26일 글을 시작한 이후 1,735일째 되는 날 블로그 누적 방문 횟수가 1억을 돌파했다. 이는 하루 평균 5만 7637번, 1.5초에 한 번씩 독자들이 찾아와야 가능한 수치이다.\n\n바쁜 일상 속에서 천문학적 희소성을 지닌 자연 현상과 개인이 묵묵히 쌓아 올린 기록의 무게를 돌아보게 만드는 순간이다. 다음 관전 포인트는 구름 낀 서울 하늘 틈새로 과연 그 거대한 달의 모습을 직접 확인할 수 있을지 여부다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-24T15:31:29.261792Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
