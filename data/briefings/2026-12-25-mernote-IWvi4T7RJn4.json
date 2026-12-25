@@ -1,0 +1,19 @@
+{
+  "video_id": "IWvi4T7RJn4",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "SK하이닉스·삼성전자 주가 흔든 미국 법, 악재일까 호재일까?",
+  "published_at": "2026-12-25T05:10:47Z",
+  "video_url": "https://www.youtube.com/watch?v=IWvi4T7RJn4",
+  "thumbnail_url": "https://i.ytimg.com/vi/IWvi4T7RJn4/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-25T15:33:11.396655Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

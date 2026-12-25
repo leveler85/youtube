@@ -1,0 +1,19 @@
+{
+  "video_id": "2hcFnH_f2aA",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "강남 불패 신화, 이번엔 깨질까? (박종훈의 지식한방)",
+  "published_at": "2026-12-25T01:00:30Z",
+  "video_url": "https://www.youtube.com/watch?v=2hcFnH_f2aA",
+  "thumbnail_url": "https://i.ytimg.com/vi/2hcFnH_f2aA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-25T15:32:58.392513Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "nXxJht2G_I0",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "집값 잡으려다 세입자만 밀어내는 토허제?",
+  "published_at": "2026-12-20T14:15:15Z",
+  "video_url": "https://www.youtube.com/watch?v=nXxJht2G_I0",
+  "thumbnail_url": "https://i.ytimg.com/vi/nXxJht2G_I0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-25T15:33:06.338878Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

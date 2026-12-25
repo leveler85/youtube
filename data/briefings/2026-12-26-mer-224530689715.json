@@ -1,0 +1,19 @@
+{
+  "video_id": "224530689715",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "한국은행이 세종시로 가도 될까? (feat. 미국, 스위스, 브라질)",
+  "published_at": "2026-12-25T15:10:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224530689715",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMjVfMTgz/MDAxNzk4MTkzNTMzNjc1.MSEtAvXCCRlYscTNdSjfgyamBm8UZ_bwDMYbz6w62VQg.gSkkXWj1fF6M_oJv6UgibqUdYQppHnxYS5WbFVgU7akg.JPEG/mkjf3lvv.jpg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**한국은행 세종시 이전의 맹점**\n\n정부의 제2차 공공기관 지방이전 계획에 따라 한국은행의 세종시 이전이 결정되었으나, 이는 미국, 영국, 스위스 등 주요국의 중앙은행 운영 구조와 비교할 때 금융시장의 실제 작동 메커니즘을 간과한 조치다. 한국은행은 기준금리 결정뿐만 아니라 유동성 조절, 외환시장 안정, 한은금융망 운영 등 실물 금융 거래를 직접 집행하는 기관이며, 이 조직의 절대다수는 서울에 집중되어 있다. \n\n미국 연방준비시스템은 통화정책을 결정하는 워싱턴DC의 연방준비제도이사회와 공개시장운영 등 실제 금융 거래를 집행하는 뉴욕 연방준비은행이 분리되어 있다. 영란은행은 런던 본점을 유지하면서 지방 거점을 확대하는 방식을 택하고 있고, 스위스 중앙은행 역시 통화정책 연구 부문은 취리히에, 현금공급 부문은 베른에 나누어 두었다. 신행정수도로 본점을 이전한 브라질 중앙은행조차도 공개시장운영국인 데마브는 옛 수도인 리우데자네이루에 남겨두었다. 즉, 한 나라에 중앙은행이 하나여도 정책 결정과 시장 집행 기능이 물리적으로 분리되는 것은 글로벌 표준에 가깝다.\n\n중앙은행의 독립성은 물리적 거리보다는 총재의 임기, 해임 요건, 금리 결정권 등에 의해 좌우되므로 세종시 이전 자체가 곧바로 독립성 훼손으로 이어지지는 않는다. 그러나 정부가 정책 공조 강화를 명분으로 중앙은행의 본점 이전을 주도하는 모습은 해외투자자들에게 부정적인 신호를 줄 수 있다. 따라서 한국은행이 세종시로 이전하더라도 미국의 뉴욕 연은처럼 금융시장과 긴밀히 소통하고 거래를 집행하는 핵심 실무 기능은 서울에 남겨두는 현실적인 보완책이 필요하다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-25T15:33:15.630983Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

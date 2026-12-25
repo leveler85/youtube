@@ -1,0 +1,19 @@
+{
+  "video_id": "7_FrP0Hm5xM",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "물도 안 나오는 쿠바 근황",
+  "published_at": "2026-12-25T06:00:18Z",
+  "video_url": "https://www.youtube.com/watch?v=7_FrP0Hm5xM",
+  "thumbnail_url": "https://i.ytimg.com/vi/7_FrP0Hm5xM/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-25T15:33:09.135496Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
