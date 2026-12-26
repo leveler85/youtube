@@ -1,0 +1,19 @@
+{
+  "video_id": "2McJKzbm8z0",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "\"돈 없는 고학력자 노려라\" 배달 할인 없이 평당 매출 1위. 에코백 품절 대란 일으킨 트레이더 조의 역발상 경영. (박소령 / 비즈니스 칼럼니스트)",
+  "published_at": "2026-12-26T11:55:31Z",
+  "video_url": "https://www.youtube.com/watch?v=2McJKzbm8z0",
+  "thumbnail_url": "https://i.ytimg.com/vi/2McJKzbm8z0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-26T14:46:06.187073Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

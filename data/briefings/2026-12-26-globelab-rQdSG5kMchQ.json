@@ -1,0 +1,19 @@
+{
+  "video_id": "rQdSG5kMchQ",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "[합본] 최준영 박사의 2026년 러시아 우크라이나 전쟁 몰아보기",
+  "published_at": "2026-12-25T23:00:11Z",
+  "video_url": "https://www.youtube.com/watch?v=rQdSG5kMchQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/rQdSG5kMchQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-26T14:46:10.432412Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

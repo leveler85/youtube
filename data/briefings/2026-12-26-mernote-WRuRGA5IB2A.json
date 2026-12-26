@@ -1,0 +1,19 @@
+{
+  "video_id": "WRuRGA5IB2A",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "효성 조석래 회장 떠난 지 2년 반, 경찰은 왜 서울대병원에 갔을까?",
+  "published_at": "2026-12-26T01:40:47Z",
+  "video_url": "https://www.youtube.com/watch?v=WRuRGA5IB2A",
+  "thumbnail_url": "https://i.ytimg.com/vi/WRuRGA5IB2A/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-26T14:46:13.316913Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

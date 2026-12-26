@@ -1,0 +1,19 @@
+{
+  "video_id": "iCSG7jMit88",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "일본에서 11조원 몰린 세액공제  아이디어",
+  "published_at": "2026-12-26T10:30:48Z",
+  "video_url": "https://www.youtube.com/watch?v=iCSG7jMit88",
+  "thumbnail_url": "https://i.ytimg.com/vi/iCSG7jMit88/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-26T14:46:00.057552Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "hsRNJ6sLfPg",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "GPU값이 떨어질 때 이런 기업이 돈 번다 (박종훈의 지식한방)",
+  "published_at": "2026-12-26T10:15:08Z",
+  "video_url": "https://www.youtube.com/watch?v=hsRNJ6sLfPg",
+  "thumbnail_url": "https://i.ytimg.com/vi/hsRNJ6sLfPg/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-26T14:45:56.530150Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
