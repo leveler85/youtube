@@ -1,0 +1,19 @@
+{
+  "video_id": "pM9aHT_iuKE",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "2007년 아프간 피랍 21명 생환 협상의 주인공 전격 인터뷰. 탈레반과 43일간의 극비 담판 (전 국정원 요원 선글라스맨)",
+  "published_at": "2026-12-27T05:55:30Z",
+  "video_url": "https://www.youtube.com/watch?v=pM9aHT_iuKE",
+  "thumbnail_url": "https://i.ytimg.com/vi/pM9aHT_iuKE/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-27T15:10:58.019315Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

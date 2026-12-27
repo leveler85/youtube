@@ -1,0 +1,19 @@
+{
+  "video_id": "IMoRBMnTn0k",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "버핏은 안 샀는데 우리는 뭘 샀을까? 12월 경제 뉴스 9가지 [주간 메르노트 #14]",
+  "published_at": "2026-12-27T09:51:20Z",
+  "video_url": "https://www.youtube.com/watch?v=IMoRBMnTn0k",
+  "thumbnail_url": "https://i.ytimg.com/vi/IMoRBMnTn0k/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-27T15:11:03.602603Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

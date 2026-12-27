@@ -1,0 +1,19 @@
+{
+  "video_id": "1PLL_-RgDyY",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "\"AI로 보안 진단하면 해킹 더 쉬워진다\" 암호 전문가가 경고하는 AI 보안의 역설 (서울대학교 수리과학부 천정희 교수)",
+  "published_at": "2026-12-27T11:55:09Z",
+  "video_url": "https://www.youtube.com/watch?v=1PLL_-RgDyY",
+  "thumbnail_url": "https://i.ytimg.com/vi/1PLL_-RgDyY/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-27T15:10:57.434756Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "MLl_Oaalx1s",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "SK 최태원 9,440억 재산분할, 내 집의 가격을 가르는 딱 하루",
+  "published_at": "2026-12-27T06:30:23Z",
+  "video_url": "https://www.youtube.com/watch?v=MLl_Oaalx1s",
+  "thumbnail_url": "https://i.ytimg.com/vi/MLl_Oaalx1s/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-27T15:11:04.161576Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

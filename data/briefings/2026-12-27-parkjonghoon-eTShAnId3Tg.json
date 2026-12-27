@@ -1,0 +1,19 @@
+{
+  "video_id": "eTShAnId3Tg",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "손정의 670조 승부수, 삼전·하이닉스에 독 될까? (박종훈의 지식한방)",
+  "published_at": "2026-12-27T08:15:13Z",
+  "video_url": "https://www.youtube.com/watch?v=eTShAnId3Tg",
+  "thumbnail_url": "https://i.ytimg.com/vi/eTShAnId3Tg/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-27T15:10:49.351177Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

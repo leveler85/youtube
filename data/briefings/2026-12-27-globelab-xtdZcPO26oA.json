@@ -1,0 +1,19 @@
+{
+  "video_id": "xtdZcPO26oA",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "트럼프의 말보다 유조선의 움직임에 주목하는 이유 | 2027년 세계 경제 전망 f. 이대진 대표 [지구본 초대석]",
+  "published_at": "2026-12-26T23:00:04Z",
+  "video_url": "https://www.youtube.com/watch?v=xtdZcPO26oA",
+  "thumbnail_url": "https://i.ytimg.com/vi/xtdZcPO26oA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-27T15:11:00.743463Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
