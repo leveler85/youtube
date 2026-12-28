@@ -1,0 +1,19 @@
+{
+  "video_id": "VcSFUz6B954",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "굶고 술도 끊었는데 콜레스테롤이 그대로인 이유",
+  "published_at": "2026-12-28T14:15:25Z",
+  "video_url": "https://www.youtube.com/watch?v=VcSFUz6B954",
+  "thumbnail_url": "https://i.ytimg.com/vi/VcSFUz6B954/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-28T18:45:19.749075Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

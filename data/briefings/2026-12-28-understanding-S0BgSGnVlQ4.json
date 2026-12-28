@@ -1,0 +1,19 @@
+{
+  "video_id": "S0BgSGnVlQ4",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "초미세 공정 한계 뚫는 1나노 후면 전력 기술. 위로 쌓는 트랜지스터와 SK하이닉스 128단 3D 디램 (고려대학교 반도체공학과 신창환 교수)",
+  "published_at": "2026-12-28T07:55:09Z",
+  "video_url": "https://www.youtube.com/watch?v=S0BgSGnVlQ4",
+  "thumbnail_url": "https://i.ytimg.com/vi/S0BgSGnVlQ4/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-28T18:45:20.769702Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

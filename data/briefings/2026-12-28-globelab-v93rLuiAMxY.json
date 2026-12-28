@@ -1,0 +1,19 @@
+{
+  "video_id": "v93rLuiAMxY",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "\"결국 한국까지...\" 지금 선진국들이 더 분열하는 진짜 이유 f.조귀동 에디터 [지구본 초대석]",
+  "published_at": "2026-12-27T22:00:21Z",
+  "video_url": "https://www.youtube.com/watch?v=v93rLuiAMxY",
+  "thumbnail_url": "https://i.ytimg.com/vi/v93rLuiAMxY/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-28T18:45:24.019818Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

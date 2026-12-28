@@ -1,0 +1,19 @@
+{
+  "video_id": "hr4JHhNLfoU",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "미국의 쿠바 공습, 진짜 의도는 무엇인가? [지구본 뉴스룸]",
+  "published_at": "2026-12-28T16:27:44Z",
+  "video_url": "https://www.youtube.com/watch?v=hr4JHhNLfoU",
+  "thumbnail_url": "https://i.ytimg.com/vi/hr4JHhNLfoU/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-28T18:45:23.500421Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

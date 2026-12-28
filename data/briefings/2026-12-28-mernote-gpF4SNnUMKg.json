@@ -1,0 +1,19 @@
+{
+  "video_id": "gpF4SNnUMKg",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "한국은행 비상금이 바닥날 뻔했다, 다음 차례는 우리 세금?",
+  "published_at": "2026-12-28T08:06:58Z",
+  "video_url": "https://www.youtube.com/watch?v=gpF4SNnUMKg",
+  "thumbnail_url": "https://i.ytimg.com/vi/gpF4SNnUMKg/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-28T18:45:26.765737Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

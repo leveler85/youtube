@@ -1,0 +1,19 @@
+{
+  "video_id": "zuz06qjpNaM",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[하이라이트] 쿠바 공습 전 짚어본 트럼프의 큰 그림, 미국은 왜 쿠바를 노렸나 (12월 16일 방송) (언더스탠딩 김상훈 기자)",
+  "published_at": "2026-12-28T12:25:26Z",
+  "video_url": "https://www.youtube.com/watch?v=zuz06qjpNaM",
+  "thumbnail_url": "https://i.ytimg.com/vi/zuz06qjpNaM/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-28T18:45:20.242271Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
