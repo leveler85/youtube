@@ -1,0 +1,19 @@
+{
+  "video_id": "ydpS6XOXYIA",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "AI가 일 다해주고 돈 벌어오는 세상이라면 일 계속 하시겠습니까?",
+  "published_at": "2026-12-29T14:15:03Z",
+  "video_url": "https://www.youtube.com/watch?v=ydpS6XOXYIA",
+  "thumbnail_url": "https://i.ytimg.com/vi/ydpS6XOXYIA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-29T16:18:39.598658Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

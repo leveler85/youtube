@@ -1,0 +1,19 @@
+{
+  "video_id": "XyQmLS53T0g",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "쿠바에 중국과 러시아의 감청 기지가 있다?",
+  "published_at": "2026-12-29T09:09:21Z",
+  "video_url": "https://www.youtube.com/watch?v=XyQmLS53T0g",
+  "thumbnail_url": "https://i.ytimg.com/vi/XyQmLS53T0g/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-29T16:18:45.682520Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

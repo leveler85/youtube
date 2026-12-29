@@ -1,0 +1,19 @@
+{
+  "video_id": "-WgtU2OuUB0",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "(12/28/26, 월) 트럼프, 쿠바 기자회견 23:30 | 트럼프 서명식, 군인 장애 보상금 관련 | 5년물국채입찰 | 미국 증시 실시간",
+  "published_at": "2026-12-28T22:42:13Z",
+  "video_url": "https://www.youtube.com/watch?v=-WgtU2OuUB0",
+  "thumbnail_url": "https://i.ytimg.com/vi/-WgtU2OuUB0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-29T16:18:51.806359Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

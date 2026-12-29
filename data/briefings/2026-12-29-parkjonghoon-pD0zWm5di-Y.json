@@ -1,0 +1,19 @@
+{
+  "video_id": "pD0zWm5di-Y",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "중국의 무력 침공보다 더 무서운 일이 벌어지고 있다 (박종훈의 지식한방)",
+  "published_at": "2026-12-29T10:15:14Z",
+  "video_url": "https://www.youtube.com/watch?v=pD0zWm5di-Y",
+  "thumbnail_url": "https://i.ytimg.com/vi/pD0zWm5di-Y/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-29T16:18:32.938877Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

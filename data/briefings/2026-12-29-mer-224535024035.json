@@ -1,0 +1,19 @@
+{
+  "video_id": "224535024035",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "효성그룹 조석래 회장의 죽음의 미스테리 A/S (feat. TPN)",
+  "published_at": "2026-12-29T02:00:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224535024035",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMjlfMjY1/MDAxNzk4NTA3ODg4NjA2.YQw_Z6Xg4UJ8QYLlliANa10Ju1qMV9M_gEctRtdoz-Eg.xAajA7nlcG8tEwG81GW7Q0Ka7mq7YBUeaZL88jmT1icg.JPEG/nspwyuqp.jpg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**조석래 회장 사망 수사의 미스터리**\n\n효성그룹 조석래 명예회장의 사망을 둘러싼 경찰 수사가 살인 혐의와 경기남부경찰청의 투입이라는 이례적인 정황으로 주목받고 있다. 의료 사고의 통상적 죄명인 업무상과실치사가 아닌 살인 혐의가 적용된 배경에는 검찰 자문의의 감정서가 결정적으로 작용했다. 서울대병원은 적절한 치료가 이루어졌다는 입장이지만, 수사 당국은 연명의료 중단 과정과 약물 투여의 적법성을 정밀하게 들여다보고 있는 중이다.\n\n연합뉴스 보도에 따르면 경찰은 조 명예회장이 사망하기 수일 전에 총정맥영양 공급이 중단된 기록을 확보했다. 연명의료결정법 제19조 제2항에 따르면 영양분 공급은 연명의료를 중단하더라도 유지해야 하는 항목이지만, 환자의 상태나 감염 위험 등에 따라 의학적 판단으로 중단 사유가 발생할 수 있어 법 위반 여부는 단정하기 어렵다. 또한 경찰은 조 명예회장이 사망 당일 과다한 약물 투여로 의식을 잃었을 가능성과, 의식을 잃은 후에도 진통제 등 약물 투여량을 늘린 과정에 의학적 이유가 있었는지를 의심하고 있다. 경기도의 한 골프장 관련 기업 비리를 내사하던 경기남부경찰청 반부패·경제범죄수사대가 이 사건을 수사하게 된 배경에는 조 회장의 안락사 관련 논의가 해당 골프장에서 오갔다는 첩보가 작용한 것으로 알려졌다.\n\n재벌 회장의 사망 사건이 의료 과실을 넘어 살인 혐의 수사로 비화된 것은 연명의료와 호스피스 치료의 법적 경계에 대한 중대한 선례를 남길 수 있다. 향후 수사 과정에서 TPN 중단과 약물 투여의 의학적 타당성이 어떻게 증명되는지가 법적 공방의 향방을 가르는 핵심 관전 포인트가 될 것이다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-29T16:19:18.696969Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

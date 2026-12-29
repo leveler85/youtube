@@ -1,0 +1,19 @@
+{
+  "video_id": "o81Aw9TDKcs",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "국민소득 4만 달러인데, 멸망하는 자영업 근황",
+  "published_at": "2026-12-29T10:33:24Z",
+  "video_url": "https://www.youtube.com/watch?v=o81Aw9TDKcs",
+  "thumbnail_url": "https://i.ytimg.com/vi/o81Aw9TDKcs/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-29T16:18:35.206570Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

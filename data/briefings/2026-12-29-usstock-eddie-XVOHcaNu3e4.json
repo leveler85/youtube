@@ -1,0 +1,19 @@
+{
+  "video_id": "XVOHcaNu3e4",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "(실시간) 트럼프, 쿠바 공습 이번 주에 할까? | 7년물 국채 입찰 | 중국 보복 우려 속, 반도체 지수 반등 | 미국 증시 실시간",
+  "published_at": "2026-12-29T06:51:39Z",
+  "video_url": "https://www.youtube.com/watch?v=XVOHcaNu3e4",
+  "thumbnail_url": "https://i.ytimg.com/vi/XVOHcaNu3e4/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-29T16:18:51.159037Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
