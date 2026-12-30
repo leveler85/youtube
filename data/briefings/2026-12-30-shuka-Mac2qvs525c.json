@@ -1,0 +1,19 @@
+{
+  "video_id": "Mac2qvs525c",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "너희 돈 그렇게 써서 감당 가능하냐?",
+  "published_at": "2026-12-30T10:06:05Z",
+  "video_url": "https://www.youtube.com/watch?v=Mac2qvs525c",
+  "thumbnail_url": "https://i.ytimg.com/vi/Mac2qvs525c/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-30T16:23:48.934164Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

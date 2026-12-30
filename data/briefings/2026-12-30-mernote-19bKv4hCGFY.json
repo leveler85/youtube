@@ -1,0 +1,19 @@
+{
+  "video_id": "19bKv4hCGFY",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "\"정년 늘려준다더니 연금도 늦다\" 1969년생이 한 살 더 다녀도 7,200만 원 비는 진짜 이유",
+  "published_at": "2026-12-30T08:32:02Z",
+  "video_url": "https://www.youtube.com/watch?v=19bKv4hCGFY",
+  "thumbnail_url": "https://i.ytimg.com/vi/19bKv4hCGFY/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-30T16:24:01.496047Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

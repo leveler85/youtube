@@ -1,0 +1,19 @@
+{
+  "video_id": "ZgG7HoMVoXI",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "네타냐후는 물러났지만 끝나지 않았다… 총리 교체 이후 이스라엘이 더 위험해진 이유 (서강대 유로메나 연구소 성일광 교수)",
+  "published_at": "2026-12-30T07:55:18Z",
+  "video_url": "https://www.youtube.com/watch?v=ZgG7HoMVoXI",
+  "thumbnail_url": "https://i.ytimg.com/vi/ZgG7HoMVoXI/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-30T16:23:54.242694Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
