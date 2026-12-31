@@ -1,0 +1,19 @@
+{
+  "video_id": "sJNcKuPV9i0",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "작전 명령 32분 뒤 아바나항 타격, 쿠바 공습 타임라인",
+  "published_at": "2026-12-28T21:00:23Z",
+  "video_url": "https://www.youtube.com/watch?v=sJNcKuPV9i0",
+  "thumbnail_url": "https://i.ytimg.com/vi/sJNcKuPV9i0/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-31T16:06:18.734685Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

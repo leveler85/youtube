@@ -1,0 +1,19 @@
+{
+  "video_id": "S9rTJ36F4f4",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "(실시간) 올해 마지막 미장과 새해 카운트다운 | 다사다난했던 2026년, 이젠 안녕 | 트럼프, 이란 공습 논의, 유가 5% 상승 | 미국 증시 실시간",
+  "published_at": "2026-12-31T11:45:43Z",
+  "video_url": "https://www.youtube.com/watch?v=S9rTJ36F4f4",
+  "thumbnail_url": "https://i.ytimg.com/vi/S9rTJ36F4f4/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-31T16:06:21.576213Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

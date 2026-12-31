@@ -1,0 +1,19 @@
+{
+  "video_id": "-PLt4lcZ73A",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "미국이 두 번 당한 쿠바의 진짜 무기 (박종훈의 지식한방)",
+  "published_at": "2026-12-31T10:15:11Z",
+  "video_url": "https://www.youtube.com/watch?v=-PLt4lcZ73A",
+  "thumbnail_url": "https://i.ytimg.com/vi/-PLt4lcZ73A/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-31T16:06:06.617063Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

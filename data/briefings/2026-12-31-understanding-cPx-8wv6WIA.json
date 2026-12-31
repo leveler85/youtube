@@ -1,0 +1,19 @@
+{
+  "video_id": "cPx-8wv6WIA",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "잠이 많은 게 아니라 뇌의 문제였다…기면증의 원인과 150년 만에 등장한 혁신 신약 (강동경희대병원 신경과 신원철  교수)",
+  "published_at": "2026-12-31T12:25:37Z",
+  "video_url": "https://www.youtube.com/watch?v=cPx-8wv6WIA",
+  "thumbnail_url": "https://i.ytimg.com/vi/cPx-8wv6WIA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-31T16:06:13.449666Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

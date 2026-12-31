@@ -1,0 +1,19 @@
+{
+  "video_id": "cx7nmcmDp2k",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[우주먼지의 코스모스 몰아보기] 50년 과학 베스트셀러 160분에 완벽 이해. 빅뱅과 별의 일생부터 화성·외계 문명 탐사까지.금성에 생명체가 있다? 없다? #우주먼지 #지웅배교수",
+  "published_at": "2026-12-31T14:15:30Z",
+  "video_url": "https://www.youtube.com/watch?v=cx7nmcmDp2k",
+  "thumbnail_url": "https://i.ytimg.com/vi/cx7nmcmDp2k/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2026-12-31T16:06:13.158405Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

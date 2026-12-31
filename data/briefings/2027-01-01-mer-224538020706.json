@@ -1,0 +1,19 @@
+{
+  "video_id": "224538020706",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "건강보험공단의 5,192억원짜리 엑셀 오류 이슈가 뭘까?",
+  "published_at": "2026-12-31T15:10:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224538020706",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNjEyMzFfMjIz/MDAxNzk4NjU5MTg3ODAx.n01eMu5F2gtwvpgIOO8wjsSBADG9jVKFMpU2goNVJxwg.TMTK8ht44M0jm765TEmWS1gYk52yml7two4UoNuGIb4g.JPEG/IMG_0164.jpeg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**건강보험공단 엑셀 오류 논란**\n\n국민건강보험공단이 엑셀 서식 입력 오류를 방치하여 수천억 원의 인건비를 과다 집행한 사실이 감사원 감사로 드러났다. 기획재정부의 미온적 대처와 맞물려 공공기관 예산 관리의 허점이 고스란히 노출되었으며, 이는 건보료 인상으로 고통받는 가입자들에게 큰 충격을 주고 있다.\n\n감사원은 공단이 2016년부터 2023년까지 정부 기준을 초과해 집행한 인건비가 총 5,192억 원에 달하며, 이 중 4,292억 원이 건강보험과 장기요양보험 재정에서 충당되었다고 밝혔다. 당초 기획재정부는 9년간의 위반 금액을 소급하는 대신 2023년 한 해만 수정하여 1,443억 원의 위반 금액을 확정했고, 이를 2024년부터 2035년까지 12년에 걸쳐 분할 차감하도록 허용했다. 그러나 이 방식은 66억 원의 추가 집행 여지를 남겨 비판을 받았고, 결국 대한의사협회의 공익감사 청구로 이어져 감사원이 재차 위법 사항 15건을 확인하고 분할 차감 기간 단축과 재정 보전을 통보했다.\n\n이번 사태는 공단이 사무장병원 근절을 명목으로 직원들에게 특별사법경찰권을 부여해 달라고 요구하는 시점에 터져 나와 거센 역풍을 맞고 있다. 의협 등 의료계는 재정을 낭비한 공단이 수사권까지 갖는 것은 부당하다며 관련 법안 폐기를 요구하고 있다. 보험료 누수를 막기 위해서는 불법 개설 의료기관 단속뿐만 아니라 공단 내부의 예산 집행 투명성 확보가 시급하다는 지적이 나온다.",
+  "failure_reason": null,
+  "generated_at": "2026-12-31T16:06:29.794126Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
