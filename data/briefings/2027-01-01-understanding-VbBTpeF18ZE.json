@@ -1,0 +1,19 @@
+{
+  "video_id": "VbBTpeF18ZE",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[노벨경제학상 몰아보기] 입시·결혼부터 성과급과 범죄 처벌까지. 인간 본성을 꿰뚫는 선택과 제도 설계 (연세대 경제학부 한순구 교수)",
+  "published_at": "2027-01-01T11:55:07Z",
+  "video_url": "https://www.youtube.com/watch?v=VbBTpeF18ZE",
+  "thumbnail_url": "https://i.ytimg.com/vi/VbBTpeF18ZE/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2027-01-01T16:28:37.787916Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "224539637156",
+  "channel_slug": "mer",
+  "channel_name": "메르의 블로그",
+  "title": "SK하이닉스가 20년된 구형 DUV를 9조원어치나 사는 비밀",
+  "published_at": "2027-01-01T15:10:00Z",
+  "video_url": "https://blog.naver.com/ranto28/224539637156",
+  "thumbnail_url": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTE3/MDAxNzk4Nzk3MTkwOTg1.cZ19kMiwzA6_B1DR1ZYUs_cKFJfZBiPUWX8auv2igM0g.Yo3ZRbOE-XpQ7yatjLTYlRGwi3cdgpkio3rrw3iw4MAg.JPEG/qc3pwqdi.jpg?type=s3",
+  "duration_seconds": 0,
+  "discovery_source": "naver_blog_rss",
+  "source_type": "naver_blog",
+  "status": "ok",
+  "summary": "**SK하이닉스의 9조원대 DUV 장비 대량 구매 배경**\n\n최첨단 극자외선 장비가 상용화된 상황에서도 SK하이닉스가 20년 된 구형 심자외선 장비를 9조원어치나 대거 사들이는 이유는 반도체 제조 공정의 특성과 비용 효율성 때문이다. 반도체는 수십 번의 노광 공정을 거쳐 제작되는데, 모든 회로를 미세하게 그릴 필요가 없어 굵은 전원선 등은 가격이 저렴한 심자외선 장비로 처리하는 것이 경제적이다. 나아가 대규모 공장 증설 시 극자외선 장비만 늘리면 공정 속도가 맞지 않아 후속 공정의 심자외선 장비가 병목현상의 원인이 되므로 양 장비의 균형 있는 확보가 필수적이다.\n\nSK하이닉스는 네덜란드 ASML과 9조3134억원 규모의 심자외선 장비 구매 계약을 체결했다고 2026년 12월 30일 공시했다. 이번 취득 금액은 SK하이닉스 자산총액의 5.3퍼센트에 해당하며, 취득 예정일은 2028년 12월 31일이다. 이 계약 금액은 ASML의 2025년 전 세계 심자외선 장비 전체 매출액의 54퍼센트에 달하는 엄청난 물량이다. 웨이퍼 한 장을 가공할 때 극자외선 장비가 5번 사용되고 심자외선 장비가 35번 사용된다고 가정할 때, 생산량을 늘릴 경우 심자외선 장비의 수요는 비례해서 급증할 수밖에 없다.\n\n이번 대규모 투자는 SK하이닉스가 메모리 반도체 시장 확대를 대비해 공격적인 설비 확충에 나섰음을 보여주는 명확한 신호다. 2026년 3월의 극자외선 장비 12조원 투주에 이어 이번 9조원대 심자외선 장비 구매까지 더해지면서 1년간 공시된 노광장비 투자액만 21조원을 넘어섰다. 경쟁사인 삼성전자가 보수적인 기조를 보이는 것과 달리 하이닉스는 전례 없는 공격적 베팅을 지속하고 있으며, 향후 메모리 반도체 시장의 수요 변동에 따라 이 승부수가 어떤 성과로 이어질지가 핵심 관전 포인트다.",
+  "failure_reason": null,
+  "generated_at": "2027-01-01T16:28:47.191627Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

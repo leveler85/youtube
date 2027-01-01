@@ -1,0 +1,19 @@
+{
+  "video_id": "q3R1XxNiA_c",
+  "channel_slug": "parkjonghoon",
+  "channel_name": "박종훈의 지식한방",
+  "title": "2027년 자산 격차를 줄일 기회는 금리에서 온다 (박종훈의 지식한방)",
+  "published_at": "2027-01-01T10:15:38Z",
+  "video_url": "https://www.youtube.com/watch?v=q3R1XxNiA_c",
+  "thumbnail_url": "https://i.ytimg.com/vi/q3R1XxNiA_c/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2027-01-01T16:28:30.582613Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,19 @@
+{
+  "video_id": "IGm_PVGpneA",
+  "channel_slug": "shuka",
+  "channel_name": "슈카월드",
+  "title": "우리가 재무장해서 평화를 지키겠습니다.",
+  "published_at": "2027-01-01T09:37:15Z",
+  "video_url": "https://www.youtube.com/watch?v=IGm_PVGpneA",
+  "thumbnail_url": "https://i.ytimg.com/vi/IGm_PVGpneA/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2027-01-01T16:28:33.052435Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

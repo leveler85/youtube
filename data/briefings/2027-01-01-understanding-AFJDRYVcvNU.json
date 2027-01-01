@@ -1,0 +1,19 @@
+{
+  "video_id": "AFJDRYVcvNU",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "이 힘든 걸 한국은 어떻게 해냈을까",
+  "published_at": "2027-01-01T14:15:12Z",
+  "video_url": "https://www.youtube.com/watch?v=AFJDRYVcvNU",
+  "thumbnail_url": "https://i.ytimg.com/vi/AFJDRYVcvNU/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2027-01-01T16:28:37.458172Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
