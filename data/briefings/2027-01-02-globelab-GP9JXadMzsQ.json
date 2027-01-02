@@ -1,0 +1,19 @@
+{
+  "video_id": "GP9JXadMzsQ",
+  "channel_slug": "globelab",
+  "channel_name": "지구본연구소",
+  "title": "첫눈 오는 날이 공휴일?",
+  "published_at": "2027-01-02T03:18:14Z",
+  "video_url": "https://www.youtube.com/watch?v=GP9JXadMzsQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/GP9JXadMzsQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2027-01-02T15:11:44.190806Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

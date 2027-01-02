@@ -1,0 +1,19 @@
+{
+  "video_id": "G2jk1juVRlQ",
+  "channel_slug": "usstock-eddie",
+  "channel_name": "미국주식 에디",
+  "title": "[긴급속보] 트럼프, 이란 결국 공습! 월요일 미국 증시 블랙먼데이 오나?",
+  "published_at": "2027-01-02T00:18:24Z",
+  "video_url": "https://www.youtube.com/watch?v=G2jk1juVRlQ",
+  "thumbnail_url": "https://i.ytimg.com/vi/G2jk1juVRlQ/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2027-01-02T15:11:49.226263Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

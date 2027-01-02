@@ -1,0 +1,19 @@
+{
+  "video_id": "T9oLuH_PioU",
+  "channel_slug": "mernote",
+  "channel_name": "메르노트",
+  "title": "\"돈은 네가 대라\" 주민 500명 텍사스 마을에 한국 돈 13조가 먼저 가는 진짜 속사정",
+  "published_at": "2027-01-02T08:19:03Z",
+  "video_url": "https://www.youtube.com/watch?v=T9oLuH_PioU",
+  "thumbnail_url": "https://i.ytimg.com/vi/T9oLuH_PioU/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2027-01-02T15:11:46.467682Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

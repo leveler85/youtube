@@ -1,0 +1,19 @@
+{
+  "video_id": "mpU4g426ARk",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "푸틴이 죽어도 러우전쟁은 안 끝난다",
+  "published_at": "2027-01-02T14:15:36Z",
+  "video_url": "https://www.youtube.com/watch?v=mpU4g426ARk",
+  "thumbnail_url": "https://i.ytimg.com/vi/mpU4g426ARk/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2027-01-02T15:11:40.772908Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}

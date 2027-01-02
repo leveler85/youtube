@@ -1,0 +1,19 @@
+{
+  "video_id": "weI1T70a7IE",
+  "channel_slug": "understanding",
+  "channel_name": "언더스탠딩",
+  "title": "[민태기 몰아보기] 순금보다 얼음 녹이기가 더 힘든 역설. 증기기관부터 배터리·반도체까지 산업을 이끈 열역학 총정리 (에스엔에이치 민태기 소장)",
+  "published_at": "2027-01-02T11:55:38Z",
+  "video_url": "https://www.youtube.com/watch?v=weI1T70a7IE",
+  "thumbnail_url": "https://i.ytimg.com/vi/weI1T70a7IE/hqdefault.jpg",
+  "duration_seconds": 0,
+  "discovery_source": "rss",
+  "source_type": "youtube",
+  "status": "failed",
+  "summary": null,
+  "failure_reason": "session_expired",
+  "generated_at": "2027-01-02T15:11:41.190568Z",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "prompt_version": "v1"
+}
